@@ -2302,24 +2302,24 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-11-28T20:17:44Z",
+      "last_modified": "2026-11-29T18:38:14Z",
       "location": "Milano",
       "neutral": false,
       "round": "12",
-      "sequence": 22,
+      "sequence": 23,
       "serie_a_standing": {
         "context": [
           {
             "played": 13,
-            "points": 32,
+            "points": 33,
             "position": 2,
-            "team": "Inter"
+            "team": "Roma"
           },
           {
-            "played": 12,
-            "points": 30,
+            "played": 13,
+            "points": 32,
             "position": 3,
-            "team": "Roma"
+            "team": "Inter"
           },
           {
             "played": 12,
@@ -2350,7 +2350,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-11-28T20:17:44Z",
+        "updated_at": "2026-11-29T18:38:14Z",
         "wins": 8
       },
       "source": "AC Milan",
@@ -2831,24 +2831,24 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Cagliari",
-      "last_modified": "2026-11-28T20:17:44Z",
+      "last_modified": "2026-11-29T18:38:14Z",
       "location": "Italy",
       "neutral": false,
       "round": "13",
-      "sequence": 17,
+      "sequence": 18,
       "serie_a_standing": {
         "context": [
           {
             "played": 13,
-            "points": 32,
+            "points": 33,
             "position": 2,
-            "team": "Inter"
+            "team": "Roma"
           },
           {
-            "played": 12,
-            "points": 30,
+            "played": 13,
+            "points": 32,
             "position": 3,
-            "team": "Roma"
+            "team": "Inter"
           },
           {
             "played": 12,
@@ -2879,7 +2879,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-11-28T20:17:44Z",
+        "updated_at": "2026-11-29T18:38:14Z",
         "wins": 8
       },
       "source": "AC Milan",
@@ -2962,6 +2962,60 @@
           "verified_at": "2026-11-19T07:37:22Z",
           "watch_url": "https://cbcsport.az/live/",
           "watch_url_type": "live_page",
+          "web_stream_free": "unknown"
+        },
+        {
+          "availability_evidence": [],
+          "availability_label": "Gratuità da verificare",
+          "broadcast_free": false,
+          "broadcast_start": "2026-12-10T21:00:00+01:00",
+          "broadcast_start_rome": "21:00",
+          "broadcaster": "tabii Spor",
+          "broadcaster_home_url": null,
+          "competition": "UEFA Europa League",
+          "confidence": 70,
+          "country": "ZZ",
+          "country_code": "ZZ",
+          "date": "2026-12-10",
+          "discovered_dynamically": true,
+          "evidence": [
+            {
+              "broadcaster_page": null,
+              "guide": "Spor Ekranı",
+              "programme_start": "2026-12-10T21:00:00+01:00",
+              "source_type": "guide",
+              "source_url": "https://www.sporekrani.com/home/match/499577/2026/12/10/milan-sunderland-uefa-avrupa-ligi-hangi-kanalda",
+              "verified_at": "2026-11-29T18:38:14Z"
+            }
+          ],
+          "fixture_cache_key": "europa-league|2026/27|2026-12-10|milan|sunderland",
+          "free_or_pay": "unknown",
+          "italian_primary": false,
+          "language": "",
+          "market_tier": 3,
+          "match": "AC Milan - Sunderland FC",
+          "match_confirmed": true,
+          "platforms": "TV/streaming da verificare",
+          "priority": 0,
+          "reason": "exact fixture found in match-specific schedule",
+          "registration": "not_required",
+          "requires_registration": false,
+          "rights_cache_key": "europa-league|2026/27|ZZ",
+          "rights_confirmed": false,
+          "rights_cycle": null,
+          "rights_valid_from": null,
+          "rights_valid_to": null,
+          "season": "2026/27",
+          "season_start": 2026,
+          "source_rights": null,
+          "source_schedule": "https://www.sporekrani.com/home/match/499577/2026/12/10/milan-sunderland-uefa-avrupa-ligi-hangi-kanalda",
+          "source_type": "guide",
+          "source_url": "https://www.sporekrani.com/home/match/499577/2026/12/10/milan-sunderland-uefa-avrupa-ligi-hangi-kanalda",
+          "status": "UNKNOWN",
+          "url": "https://www.sporekrani.com/home/match/499577/2026/12/10/milan-sunderland-uefa-avrupa-ligi-hangi-kanalda",
+          "verified_at": "2026-11-29T18:38:14Z",
+          "watch_url": null,
+          "watch_url_type": null,
           "web_stream_free": "unknown"
         },
         {
@@ -3302,7 +3356,7 @@
       "free_italian_broadcasts": [],
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-11-28T08:01:16Z",
+      "last_modified": "2026-11-29T18:38:14Z",
       "location": "",
       "neutral": false,
       "opponent_country": "Regno Unito",
@@ -3342,7 +3396,7 @@
         "web_stream_free": "unknown"
       },
       "round": "6",
-      "sequence": 16,
+      "sequence": 17,
       "source": "AC Milan",
       "source_id": "ehuhpaea5au1xwmjpgxouwys4",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
@@ -4009,21 +4063,21 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2026-11-28T20:17:44Z",
+  "last_changed": "2026-11-29T18:38:14Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
       {
         "played": 13,
-        "points": 32,
+        "points": 33,
         "position": 2,
-        "team": "Inter"
+        "team": "Roma"
       },
       {
-        "played": 12,
-        "points": 30,
+        "played": 13,
+        "points": 32,
         "position": 3,
-        "team": "Roma"
+        "team": "Inter"
       },
       {
         "played": 12,
@@ -4054,7 +4108,7 @@
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-11-28T20:17:44Z",
+    "updated_at": "2026-11-29T18:38:14Z",
     "wins": 8
   },
   "source_errors": [
