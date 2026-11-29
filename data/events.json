@@ -2302,19 +2302,13 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-11-29T18:38:14Z",
+      "last_modified": "2026-11-29T20:40:38Z",
       "location": "Milano",
       "neutral": false,
       "round": "12",
-      "sequence": 23,
+      "sequence": 24,
       "serie_a_standing": {
         "context": [
-          {
-            "played": 13,
-            "points": 33,
-            "position": 2,
-            "team": "Roma"
-          },
           {
             "played": 13,
             "points": 32,
@@ -2322,22 +2316,28 @@
             "team": "Inter"
           },
           {
-            "played": 12,
-            "points": 27,
+            "played": 13,
+            "points": 29,
             "position": 4,
-            "team": "Milan"
+            "team": "Como"
           },
           {
             "played": 12,
-            "points": 26,
+            "points": 27,
             "position": 5,
-            "team": "Como"
+            "team": "Milan"
           },
           {
             "played": 13,
             "points": 23,
             "position": 6,
             "team": "Frosinone"
+          },
+          {
+            "played": 13,
+            "points": 21,
+            "position": 7,
+            "team": "Juventus"
           }
         ],
         "draws": 3,
@@ -2346,11 +2346,11 @@
         "pending_recoveries": [],
         "played": 12,
         "points": 27,
-        "position": 4,
+        "position": 5,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-11-29T18:38:14Z",
+        "updated_at": "2026-11-29T20:40:38Z",
         "wins": 8
       },
       "source": "AC Milan",
@@ -2831,19 +2831,13 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Cagliari",
-      "last_modified": "2026-11-29T18:38:14Z",
+      "last_modified": "2026-11-29T20:40:38Z",
       "location": "Italy",
       "neutral": false,
       "round": "13",
-      "sequence": 18,
+      "sequence": 19,
       "serie_a_standing": {
         "context": [
-          {
-            "played": 13,
-            "points": 33,
-            "position": 2,
-            "team": "Roma"
-          },
           {
             "played": 13,
             "points": 32,
@@ -2851,22 +2845,28 @@
             "team": "Inter"
           },
           {
-            "played": 12,
-            "points": 27,
+            "played": 13,
+            "points": 29,
             "position": 4,
-            "team": "Milan"
+            "team": "Como"
           },
           {
             "played": 12,
-            "points": 26,
+            "points": 27,
             "position": 5,
-            "team": "Como"
+            "team": "Milan"
           },
           {
             "played": 13,
             "points": 23,
             "position": 6,
             "team": "Frosinone"
+          },
+          {
+            "played": 13,
+            "points": 21,
+            "position": 7,
+            "team": "Juventus"
           }
         ],
         "draws": 3,
@@ -2875,11 +2875,11 @@
         "pending_recoveries": [],
         "played": 12,
         "points": 27,
-        "position": 4,
+        "position": 5,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-11-29T18:38:14Z",
+        "updated_at": "2026-11-29T20:40:38Z",
         "wins": 8
       },
       "source": "AC Milan",
@@ -4063,16 +4063,10 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2026-11-29T18:38:14Z",
+  "last_changed": "2026-11-29T20:40:38Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
-      {
-        "played": 13,
-        "points": 33,
-        "position": 2,
-        "team": "Roma"
-      },
       {
         "played": 13,
         "points": 32,
@@ -4080,22 +4074,28 @@
         "team": "Inter"
       },
       {
-        "played": 12,
-        "points": 27,
+        "played": 13,
+        "points": 29,
         "position": 4,
-        "team": "Milan"
+        "team": "Como"
       },
       {
         "played": 12,
-        "points": 26,
+        "points": 27,
         "position": 5,
-        "team": "Como"
+        "team": "Milan"
       },
       {
         "played": 13,
         "points": 23,
         "position": 6,
         "team": "Frosinone"
+      },
+      {
+        "played": 13,
+        "points": 21,
+        "position": 7,
+        "team": "Juventus"
       }
     ],
     "draws": 3,
@@ -4104,11 +4104,11 @@
     "pending_recoveries": [],
     "played": 12,
     "points": 27,
-    "position": 4,
+    "position": 5,
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-11-29T18:38:14Z",
+    "updated_at": "2026-11-29T20:40:38Z",
     "wins": 8
   },
   "source_errors": [
