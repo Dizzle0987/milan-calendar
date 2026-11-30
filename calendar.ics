@@ -493,18 +493,14 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Frosinone
 DTSTART;TZID=Europe/Rome:20261122T180000
 DTEND;TZID=Europe/Rome:20261122T200000
-DTSTAMP:20261129T204038Z
+DTSTAMP:20261130T034759Z
 UID:e0c247e803a33255e6ebefa8@milan-calendar
-SEQUENCE:24
+SEQUENCE:25
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 22/11/2026 
  18:00\nTurno: 12\nStadio: Stadio San Siro\nLocalità: Milano\nDove vederla
-  in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria 
- — giornata in corso:\n  3. Inter — 32 pt\n  4. Como — 29 pt\n▶ 5. 
- Milan — 27 pt — 12 PG — DR +14\n  6. Frosinone — 23 pt\n  7. Juven
- tus — 21 pt\nClassifica aggiornata: 29/11/2026 21:40\nFonte classifica: 
- Lega Serie A
-LAST-MODIFIED:20261129T204038Z
+  in Italia: DAZN\nFonte orario: AC Milan
+LAST-MODIFIED:20261130T034759Z
 LOCATION:Stadio San Siro\, Milano
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -566,14 +562,17 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Parma
 DTSTART;TZID=Europe/Rome:20261206T204500
 DTEND;TZID=Europe/Rome:20261206T224500
-DTSTAMP:20260925T191341Z
+DTSTAMP:20261130T034759Z
 UID:cbf473fd1fec79742484d004@milan-calendar
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 06/12/2026 
  20:45\nTurno: 14\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN\nF
- onte orario: AC Milan
-LAST-MODIFIED:20260925T191341Z
+ onte orario: AC Milan\nClassifica Serie A provvisoria — giornata in cors
+ o:\n  3. Inter — 32 pt\n  4. Como — 29 pt\n▶ 5. Milan — 27 pt — 
+ 12 PG — DR +14\n  6. Frosinone — 23 pt\n  7. Juventus — 21 pt\nClass
+ ifica aggiornata: 29/11/2026 21:40\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261130T034759Z
 LOCATION:Stadio San Siro
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -587,14 +586,14 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Sunderland FC
 DTSTART;TZID=Europe/Rome:20261210T210000
 DTEND;TZID=Europe/Rome:20261210T230000
-DTSTAMP:20261129T223907Z
+DTSTAMP:20261130T034759Z
 UID:97982c44b5b8526e3dfb5444@milan-calendar
-SEQUENCE:18
+SEQUENCE:19
 CATEGORIES:UEFA Europa League,AC Milan
 DESCRIPTION:Competizione: UEFA Europa League\nMilan: Casa\nOrario (Roma): 
  10/12/2026 21:00\nTurno: 6\nStadio: San Siro Stadium\nDove vederla:\nSky S
  port e NOW — Italia — https://www.nowtv.it/sport/calcio/milan
-LAST-MODIFIED:20261129T223907Z
+LAST-MODIFIED:20261130T034759Z
 LOCATION:San Siro Stadium
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
