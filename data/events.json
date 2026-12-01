@@ -2785,13 +2785,19 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Cagliari",
-      "last_modified": "2026-11-29T20:40:38Z",
-      "location": "Italy",
+      "last_modified": "2026-12-01T02:31:45Z",
+      "location": "Cagliari",
       "neutral": false,
       "round": "13",
-      "sequence": 19,
+      "sequence": 20,
       "serie_a_standing": {
         "context": [
+          {
+            "played": 13,
+            "points": 33,
+            "position": 2,
+            "team": "Roma"
+          },
           {
             "played": 13,
             "points": 32,
@@ -2800,47 +2806,40 @@
           },
           {
             "played": 13,
-            "points": 29,
+            "points": 30,
             "position": 4,
-            "team": "Como"
+            "team": "Milan"
           },
           {
-            "played": 12,
-            "points": 27,
+            "played": 13,
+            "points": 29,
             "position": 5,
-            "team": "Milan"
+            "team": "Como"
           },
           {
             "played": 13,
             "points": 23,
             "position": 6,
             "team": "Frosinone"
-          },
-          {
-            "played": 13,
-            "points": 21,
-            "position": 7,
-            "team": "Juventus"
           }
         ],
         "draws": 3,
-        "goal_difference": 14,
+        "goal_difference": 15,
         "losses": 1,
-        "pending_recoveries": [],
-        "played": 12,
-        "points": 27,
-        "position": 5,
-        "provisional": true,
+        "played": 13,
+        "points": 30,
+        "position": 4,
+        "provisional": false,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-11-29T20:40:38Z",
-        "wins": 8
+        "updated_at": "2026-12-01T02:31:45Z",
+        "wins": 9
       },
       "source": "AC Milan",
       "source_id": "7v1indse0cqvt4pdx8grfe3v8",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
       "start": "2026-11-30T20:45:00+01:00",
-      "status": "Fixture",
+      "status": "Played",
       "time_source": "AC Milan",
       "time_source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
       "title": "Cagliari - AC Milan",
@@ -2855,13 +2854,19 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-11-30T03:47:59Z",
-      "location": "",
+      "last_modified": "2026-12-01T02:31:45Z",
+      "location": "Italy",
       "neutral": false,
       "round": "14",
-      "sequence": 10,
+      "sequence": 11,
       "serie_a_standing": {
         "context": [
+          {
+            "played": 13,
+            "points": 33,
+            "position": 2,
+            "team": "Roma"
+          },
           {
             "played": 13,
             "points": 32,
@@ -2870,41 +2875,34 @@
           },
           {
             "played": 13,
-            "points": 29,
+            "points": 30,
             "position": 4,
-            "team": "Como"
+            "team": "Milan"
           },
           {
-            "played": 12,
-            "points": 27,
+            "played": 13,
+            "points": 29,
             "position": 5,
-            "team": "Milan"
+            "team": "Como"
           },
           {
             "played": 13,
             "points": 23,
             "position": 6,
             "team": "Frosinone"
-          },
-          {
-            "played": 13,
-            "points": 21,
-            "position": 7,
-            "team": "Juventus"
           }
         ],
         "draws": 3,
-        "goal_difference": 14,
+        "goal_difference": 15,
         "losses": 1,
-        "pending_recoveries": [],
-        "played": 12,
-        "points": 27,
-        "position": 5,
-        "provisional": true,
+        "played": 13,
+        "points": 30,
+        "position": 4,
+        "provisional": false,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-11-29T20:40:38Z",
-        "wins": 8
+        "updated_at": "2026-12-01T02:31:45Z",
+        "wins": 9
       },
       "source": "AC Milan",
       "source_id": "7zybf5vl8yomk7txslcpj14wk",
@@ -4063,10 +4061,16 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2026-11-30T03:47:59Z",
+  "last_changed": "2026-12-01T02:31:45Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
+      {
+        "played": 13,
+        "points": 33,
+        "position": 2,
+        "team": "Roma"
+      },
       {
         "played": 13,
         "points": 32,
@@ -4075,47 +4079,39 @@
       },
       {
         "played": 13,
-        "points": 29,
+        "points": 30,
         "position": 4,
-        "team": "Como"
+        "team": "Milan"
       },
       {
-        "played": 12,
-        "points": 27,
+        "played": 13,
+        "points": 29,
         "position": 5,
-        "team": "Milan"
+        "team": "Como"
       },
       {
         "played": 13,
         "points": 23,
         "position": 6,
         "team": "Frosinone"
-      },
-      {
-        "played": 13,
-        "points": 21,
-        "position": 7,
-        "team": "Juventus"
       }
     ],
     "draws": 3,
-    "goal_difference": 14,
+    "goal_difference": 15,
     "losses": 1,
-    "pending_recoveries": [],
-    "played": 12,
-    "points": 27,
-    "position": 5,
-    "provisional": true,
+    "played": 13,
+    "points": 30,
+    "position": 4,
+    "provisional": false,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-11-29T20:40:38Z",
-    "wins": 8
+    "updated_at": "2026-12-01T02:31:45Z",
+    "wins": 9
   },
   "source_errors": [
-    "ESPN recuperi Serie A: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20260801-20270630&limit=1000",
     "AC Milan: nessun orario esplicito per il Milan",
     "Gazzetta dello Sport: 404 Client Error: Not Found for url: https://www.gazzetta.it/Calcio/Serie-A/Milan/",
-    "DAZN: nessun orario esplicito per il Milan",
+    "DAZN: 403 Client Error: Forbidden for url: https://www.dazn.com/it-IT/schedule",
     "Sky Sport: nessun orario esplicito per il Milan",
     "Mediaset: 404 Client Error: Not Found for url: https://mediasetinfinity.mediaset.it/sport",
     "Prime Video: nessun orario esplicito per il Milan",
@@ -4123,6 +4119,7 @@
     "Broadcast RTL+ (AC Milan - Sunderland FC): 404 Client Error: Not Found for url: https://plus.rtl.de/video-tv/sport",
     "Broadcast MacEkran (AC Milan - Sunderland FC): 521 Server Error: <none> for url: https://macekran.com/mac/ac-milan-vs-sunderland-2026-12-10",
     "Broadcast bTV (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://www.btv.bg/programata/",
+    "Broadcast DAZN Portugal (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://www.dazn.com/pt-PT/competitor/Competitor%3A9dntj5dioj5ex52yrgwzxrq9l",
     "Broadcast HBO Max (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://www.hbomax.com/gb/en/sports"
   ],
   "sources_used": [
