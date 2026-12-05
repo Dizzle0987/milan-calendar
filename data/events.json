@@ -2785,11 +2785,11 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Cagliari",
-      "last_modified": "2026-12-05T18:43:57Z",
+      "last_modified": "2026-12-05T20:40:44Z",
       "location": "Cagliari",
       "neutral": false,
       "round": "13",
-      "sequence": 22,
+      "sequence": 23,
       "serie_a_standing": {
         "context": [
           {
@@ -2800,7 +2800,7 @@
           },
           {
             "played": 14,
-            "points": 32,
+            "points": 33,
             "position": 3,
             "team": "Inter"
           },
@@ -2818,7 +2818,7 @@
           },
           {
             "played": 14,
-            "points": 26,
+            "points": 24,
             "position": 6,
             "team": "Frosinone"
           }
@@ -2833,7 +2833,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-05T18:43:57Z",
+        "updated_at": "2026-12-05T20:40:44Z",
         "wins": 9
       },
       "source": "AC Milan",
@@ -2855,11 +2855,11 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-12-05T18:43:57Z",
+      "last_modified": "2026-12-05T20:40:44Z",
       "location": "Italy",
       "neutral": false,
       "round": "14",
-      "sequence": 13,
+      "sequence": 14,
       "serie_a_standing": {
         "context": [
           {
@@ -2870,7 +2870,7 @@
           },
           {
             "played": 14,
-            "points": 32,
+            "points": 33,
             "position": 3,
             "team": "Inter"
           },
@@ -2888,7 +2888,7 @@
           },
           {
             "played": 14,
-            "points": 26,
+            "points": 24,
             "position": 6,
             "team": "Frosinone"
           }
@@ -2903,7 +2903,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-05T18:43:57Z",
+        "updated_at": "2026-12-05T20:40:44Z",
         "wins": 9
       },
       "source": "AC Milan",
@@ -4006,7 +4006,7 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2026-12-05T18:43:57Z",
+  "last_changed": "2026-12-05T20:40:44Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
@@ -4018,7 +4018,7 @@
       },
       {
         "played": 14,
-        "points": 32,
+        "points": 33,
         "position": 3,
         "team": "Inter"
       },
@@ -4036,7 +4036,7 @@
       },
       {
         "played": 14,
-        "points": 26,
+        "points": 24,
         "position": 6,
         "team": "Frosinone"
       }
@@ -4051,7 +4051,7 @@
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-12-05T18:43:57Z",
+    "updated_at": "2026-12-05T20:40:44Z",
     "wins": 9
   },
   "source_errors": [
@@ -4069,6 +4069,7 @@
     "Broadcast FootAz Austria (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://www.footaz.at/spiel/ac-milan-vs-sunderland/",
     "Broadcast bTV (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://www.btv.bg/programata/",
     "Broadcast HBO Max (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://www.hbomax.com/gb/en/sports",
+    "Broadcast A1 Bulgaria (AC Milan - Sunderland FC): HTTPSConnectionPool(host='www.a1.bg', port=443): Max retries exceeded with url: /sporten-tv-buletin (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.a1.bg', port=443) at 0x70bb22353950>, 'Connection to www.a1.bg timed out. (connect timeout=10)'))",
     "Broadcast FootAz (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://www.footaz.pt/jogo/ac-milan-vs-sunderland/"
   ],
   "sources_used": [

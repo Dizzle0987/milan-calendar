@@ -537,18 +537,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Cagliari - AC Milan
 DTSTART;TZID=Europe/Rome:20261130T204500
 DTEND;TZID=Europe/Rome:20261130T224500
-DTSTAMP:20261205T184357Z
+DTSTAMP:20261205T204044Z
 UID:dbfe00a983f6937f6ba0d38d@milan-calendar
-SEQUENCE:22
+SEQUENCE:23
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 30/11/
  2026 20:45\nTurno: 13\nStadio: Unipol Domus\nLocalità: Cagliari\nDove ved
  erla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisor
- ia — giornata in corso:\n  2. Roma — 33 pt\n  3. Inter — 32 pt\n▶ 
+ ia — giornata in corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 
  4. Milan — 30 pt — 13 PG — DR +15\n  5. Como — 29 pt\n  6. Frosino
- ne — 26 pt\nClassifica aggiornata: 05/12/2026 19:43\nFonte classifica: L
+ ne — 24 pt\nClassifica aggiornata: 05/12/2026 21:40\nFonte classifica: L
  ega Serie A
-LAST-MODIFIED:20261205T184357Z
+LAST-MODIFIED:20261205T204044Z
 LOCATION:Unipol Domus\, Cagliari
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -562,18 +562,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Parma
 DTSTART;TZID=Europe/Rome:20261206T204500
 DTEND;TZID=Europe/Rome:20261206T224500
-DTSTAMP:20261205T184357Z
+DTSTAMP:20261205T204044Z
 UID:cbf473fd1fec79742484d004@milan-calendar
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 06/12/2026 
  20:45\nTurno: 14\nStadio: Stadio San Siro\nLocalità: Italy\nDove vederla 
  in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria 
- — giornata in corso:\n  2. Roma — 33 pt\n  3. Inter — 32 pt\n▶ 4. 
+ — giornata in corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4. 
  Milan — 30 pt — 13 PG — DR +15\n  5. Como — 29 pt\n  6. Frosinone 
- — 26 pt\nClassifica aggiornata: 05/12/2026 19:43\nFonte classifica: Lega
+ — 24 pt\nClassifica aggiornata: 05/12/2026 21:40\nFonte classifica: Lega
   Serie A
-LAST-MODIFIED:20261205T184357Z
+LAST-MODIFIED:20261205T204044Z
 LOCATION:Stadio San Siro\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
