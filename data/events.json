@@ -2785,57 +2785,11 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Cagliari",
-      "last_modified": "2026-12-05T20:40:44Z",
+      "last_modified": "2026-12-06T03:34:27Z",
       "location": "Cagliari",
       "neutral": false,
       "round": "13",
-      "sequence": 23,
-      "serie_a_standing": {
-        "context": [
-          {
-            "played": 14,
-            "points": 33,
-            "position": 2,
-            "team": "Roma"
-          },
-          {
-            "played": 14,
-            "points": 33,
-            "position": 3,
-            "team": "Inter"
-          },
-          {
-            "played": 13,
-            "points": 30,
-            "position": 4,
-            "team": "Milan"
-          },
-          {
-            "played": 14,
-            "points": 29,
-            "position": 5,
-            "team": "Como"
-          },
-          {
-            "played": 14,
-            "points": 24,
-            "position": 6,
-            "team": "Frosinone"
-          }
-        ],
-        "draws": 3,
-        "goal_difference": 15,
-        "losses": 1,
-        "pending_recoveries": [],
-        "played": 13,
-        "points": 30,
-        "position": 4,
-        "provisional": true,
-        "source": "Lega Serie A",
-        "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-05T20:40:44Z",
-        "wins": 9
-      },
+      "sequence": 24,
       "source": "AC Milan",
       "source_id": "7v1indse0cqvt4pdx8grfe3v8",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
@@ -3416,11 +3370,57 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Napoli",
-      "last_modified": "2026-09-25T19:13:41Z",
+      "last_modified": "2026-12-06T03:34:27Z",
       "location": "",
       "neutral": false,
       "round": "15",
-      "sequence": 9,
+      "sequence": 10,
+      "serie_a_standing": {
+        "context": [
+          {
+            "played": 14,
+            "points": 33,
+            "position": 2,
+            "team": "Roma"
+          },
+          {
+            "played": 14,
+            "points": 33,
+            "position": 3,
+            "team": "Inter"
+          },
+          {
+            "played": 13,
+            "points": 30,
+            "position": 4,
+            "team": "Milan"
+          },
+          {
+            "played": 14,
+            "points": 29,
+            "position": 5,
+            "team": "Como"
+          },
+          {
+            "played": 14,
+            "points": 24,
+            "position": 6,
+            "team": "Frosinone"
+          }
+        ],
+        "draws": 3,
+        "goal_difference": 15,
+        "losses": 1,
+        "pending_recoveries": [],
+        "played": 13,
+        "points": 30,
+        "position": 4,
+        "provisional": true,
+        "source": "Lega Serie A",
+        "source_url": "https://www.legaseriea.it/serie-a/classifica",
+        "updated_at": "2026-12-05T20:40:44Z",
+        "wins": 9
+      },
       "source": "AC Milan",
       "source_id": "83blnykt9oid8ui4h903drac4",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
@@ -4063,7 +4063,7 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2026-12-05T22:40:49Z",
+  "last_changed": "2026-12-06T03:34:27Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [

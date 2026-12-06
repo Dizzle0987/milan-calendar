@@ -537,18 +537,14 @@ BEGIN:VEVENT
 SUMMARY:⚽ Cagliari - AC Milan
 DTSTART;TZID=Europe/Rome:20261130T204500
 DTEND;TZID=Europe/Rome:20261130T224500
-DTSTAMP:20261205T204044Z
+DTSTAMP:20261206T033427Z
 UID:dbfe00a983f6937f6ba0d38d@milan-calendar
-SEQUENCE:23
+SEQUENCE:24
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 30/11/
  2026 20:45\nTurno: 13\nStadio: Unipol Domus\nLocalità: Cagliari\nDove ved
- erla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisor
- ia — giornata in corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 
- 4. Milan — 30 pt — 13 PG — DR +15\n  5. Como — 29 pt\n  6. Frosino
- ne — 24 pt\nClassifica aggiornata: 05/12/2026 21:40\nFonte classifica: L
- ega Serie A
-LAST-MODIFIED:20261205T204044Z
+ erla in Italia: DAZN\nFonte orario: AC Milan
+LAST-MODIFIED:20261206T033427Z
 LOCATION:Unipol Domus\, Cagliari
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -608,14 +604,17 @@ BEGIN:VEVENT
 SUMMARY:⚽ Napoli - AC Milan
 DTSTART;TZID=Europe/Rome:20261213T204500
 DTEND;TZID=Europe/Rome:20261213T224500
-DTSTAMP:20260925T191341Z
+DTSTAMP:20261206T033427Z
 UID:002c1aed5d53467e55fbd053@milan-calendar
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 13/12/
  2026 20:45\nTurno: 15\nStadio: Stadio Maradona\nDove vederla in Italia: DA
- ZN\nFonte orario: AC Milan
-LAST-MODIFIED:20260925T191341Z
+ ZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria — giornata in
+  corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4. Milan — 30 pt
+  — 13 PG — DR +15\n  5. Como — 29 pt\n  6. Frosinone — 24 pt\nClas
+ sifica aggiornata: 05/12/2026 21:40\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261206T033427Z
 LOCATION:Stadio Maradona
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
