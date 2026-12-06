@@ -142,15 +142,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ Torino - AC Milan
 DTSTART;TZID=Europe/Rome:20260823T204500
 DTEND;TZID=Europe/Rome:20260823T224500
-DTSTAMP:20261120T203024Z
+DTSTAMP:20261206T224507Z
 UID:c4a8dca2f7da4ac306231f60@milan-calendar
-SEQUENCE:15
+SEQUENCE:16
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 23/08/
- 2026 20:45\nTurno: 1\nStadio: Stadio Olimpico Grande Torino\nLocalità: To
- rino\nDove vederla in Italia: DAZN\nFonte orario: AC Milan
-LAST-MODIFIED:20261120T203024Z
-LOCATION:Stadio Olimpico Grande Torino\, Torino
+ 2026 20:45\nTurno: 1\nStadio: Stadio Olimpico Grande Torino\nDove vederla 
+ in Italia: DAZN\nFonte orario: AC Milan
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Stadio Olimpico Grande Torino
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -185,15 +185,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Venezia
 DTSTART;TZID=Europe/Rome:20260828T204500
 DTEND;TZID=Europe/Rome:20260828T224500
-DTSTAMP:20260917T045927Z
+DTSTAMP:20261206T224507Z
 UID:c842b581e5d1cee0db8d5794@milan-calendar
-SEQUENCE:22
+SEQUENCE:23
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 28/08/2026 
- 20:45\nTurno: 2\nStadio: Stadio San Siro\nLocalità: Milano\nDove vederla 
- in Italia: DAZN\nFonte orario: AC Milan
-LAST-MODIFIED:20260917T045927Z
-LOCATION:Stadio San Siro\, Milano
+ 20:45\nTurno: 2\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN\nFo
+ nte orario: AC Milan
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Stadio San Siro
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -206,15 +206,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ Juventus - AC Milan
 DTSTART;TZID=Europe/Rome:20260906T204500
 DTEND;TZID=Europe/Rome:20260906T224500
-DTSTAMP:20260917T045927Z
+DTSTAMP:20261206T224507Z
 UID:f6a0e961c790cc99304f973a@milan-calendar
-SEQUENCE:30
+SEQUENCE:31
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 06/09/
- 2026 20:45\nTurno: 3\nStadio: Allianz Stadium\nLocalità: Torino\nDove ved
- erla in Italia: DAZN\nFonte orario: AC Milan
-LAST-MODIFIED:20260917T045927Z
-LOCATION:Allianz Stadium\, Torino
+ 2026 20:45\nTurno: 3\nStadio: Allianz Stadium\nDove vederla in Italia: DAZ
+ N\nFonte orario: AC Milan
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Allianz Stadium
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -227,15 +227,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ Lazio - AC Milan
 DTSTART;TZID=Europe/Rome:20260912T180000
 DTEND;TZID=Europe/Rome:20260912T200000
-DTSTAMP:20260919T222913Z
+DTSTAMP:20261206T224507Z
 UID:9bd99a4e5de2da2051ebcc15@milan-calendar
-SEQUENCE:30
+SEQUENCE:31
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 12/09/
- 2026 18:00\nTurno: 4\nStadio: Stadio Olimpico\nLocalità: Roma\nDove veder
- la in Italia: DAZN\nFonte orario: AC Milan
-LAST-MODIFIED:20260919T222913Z
-LOCATION:Stadio Olimpico\, Roma
+ 2026 18:00\nTurno: 4\nStadio: Stadio Olimpico\nDove vederla in Italia: DAZ
+ N\nFonte orario: AC Milan
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Stadio Olimpico
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -274,15 +274,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Lecce
 DTSTART;TZID=Europe/Rome:20260920T204500
 DTEND;TZID=Europe/Rome:20260920T224500
-DTSTAMP:20261010T224241Z
+DTSTAMP:20261206T224507Z
 UID:72ccbea5301e86dea083451c@milan-calendar
-SEQUENCE:30
+SEQUENCE:31
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 20/09/2026 
- 20:45\nTurno: 5\nStadio: Stadio San Siro\nLocalità: Milano\nDove vederla 
- in Italia: DAZN\nFonte orario: AC Milan
-LAST-MODIFIED:20261010T224241Z
-LOCATION:Stadio San Siro\, Milano
+ 20:45\nTurno: 5\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN\nFo
+ nte orario: AC Milan
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Stadio San Siro
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -295,15 +295,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ Sassuolo - AC Milan
 DTSTART;TZID=Europe/Rome:20261011T180000
 DTEND;TZID=Europe/Rome:20261011T200000
-DTSTAMP:20261017T221502Z
+DTSTAMP:20261206T224507Z
 UID:efe8aeb093e233c7fe578a0b@milan-calendar
-SEQUENCE:28
+SEQUENCE:29
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 11/10/
- 2026 18:00\nTurno: 6\nStadio: MAPEI Stadium\nLocalità: Reggio Emilia\nDov
- e vederla in Italia: DAZN\; Sky Sport e NOW\nFonte orario: NOW
-LAST-MODIFIED:20261017T221502Z
-LOCATION:MAPEI Stadium\, Reggio Emilia
+ 2026 18:00\nTurno: 6\nStadio: MAPEI Stadium\nDove vederla in Italia: DAZN\
+ ; Sky Sport e NOW\nFonte orario: NOW
+LAST-MODIFIED:20261206T224507Z
+LOCATION:MAPEI Stadium
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -340,15 +340,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Atalanta
 DTSTART;TZID=Europe/Rome:20261018T180000
 DTEND;TZID=Europe/Rome:20261018T200000
-DTSTAMP:20261024T224553Z
+DTSTAMP:20261206T224507Z
 UID:f4cca29e5c6dd6bae4edb995@milan-calendar
-SEQUENCE:29
+SEQUENCE:30
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 18/10/2026 
- 18:00\nTurno: 7\nStadio: Stadio San Siro\nLocalità: Milano\nDove vederla 
- in Italia: DAZN\; Sky Sport e NOW\nFonte orario: NOW
-LAST-MODIFIED:20261024T224553Z
-LOCATION:Stadio San Siro\, Milano
+ 18:00\nTurno: 7\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN\; S
+ ky Sport e NOW\nFonte orario: NOW
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Stadio San Siro
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -384,15 +384,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ Udinese - AC Milan
 DTSTART;TZID=Europe/Rome:20261025T204500
 DTEND;TZID=Europe/Rome:20261025T224500
-DTSTAMP:20261028T000543Z
+DTSTAMP:20261206T224507Z
 UID:ed011e560d0939fa19ee726a@milan-calendar
-SEQUENCE:29
+SEQUENCE:30
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 25/10/
- 2026 20:45\nTurno: 8\nStadio: Bluenergy Stadium\nLocalità: Udine\nDove ve
- derla in Italia: DAZN\nFonte orario: AC Milan
-LAST-MODIFIED:20261028T000543Z
-LOCATION:Bluenergy Stadium\, Udine
+ 2026 20:45\nTurno: 8\nStadio: Bluenergy Stadium\nDove vederla in Italia: D
+ AZN\nFonte orario: AC Milan
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Bluenergy Stadium
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -405,15 +405,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Bologna
 DTSTART;TZID=Europe/Rome:20261028T183000
 DTEND;TZID=Europe/Rome:20261028T203000
-DTSTAMP:20261031T001105Z
+DTSTAMP:20261206T224507Z
 UID:14204818a1863bef3d12592f@milan-calendar
-SEQUENCE:21
+SEQUENCE:22
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 28/10/2026 
- 18:30\nTurno: 9\nStadio: Stadio San Siro\nLocalità: Milano\nDove vederla 
- in Italia: DAZN\nFonte orario: AC Milan
-LAST-MODIFIED:20261031T001105Z
-LOCATION:Stadio San Siro\, Milano
+ 18:30\nTurno: 9\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN\nFo
+ nte orario: AC Milan
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Stadio San Siro
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -426,15 +426,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Inter
 DTSTART;TZID=Europe/Rome:20261031T204500
 DTEND;TZID=Europe/Rome:20261031T224500
-DTSTAMP:20261107T234303Z
+DTSTAMP:20261206T224507Z
 UID:8131b669c6acbfebbf8a5c63@milan-calendar
-SEQUENCE:29
+SEQUENCE:30
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 31/10/2026 
- 20:45\nTurno: 10\nStadio: Stadio San Siro\nLocalità: Milano\nDove vederla
-  in Italia: DAZN\; Sky Sport e NOW\nFonte orario: NOW
-LAST-MODIFIED:20261107T234303Z
-LOCATION:Stadio San Siro\, Milano
+ 20:45\nTurno: 10\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN\; 
+ Sky Sport e NOW\nFonte orario: NOW
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Stadio San Siro
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -472,15 +472,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ Genoa - AC Milan
 DTSTART;TZID=Europe/Rome:20261108T150000
 DTEND;TZID=Europe/Rome:20261108T170000
-DTSTAMP:20261122T013504Z
+DTSTAMP:20261206T224507Z
 UID:4bcf433e05672498eda803a5@milan-calendar
-SEQUENCE:27
+SEQUENCE:28
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 08/11/
- 2026 15:00\nTurno: 11\nStadio: Stadio Ferraris\nLocalità: Genova\nDove ve
- derla in Italia: DAZN\nFonte orario: AC Milan
-LAST-MODIFIED:20261122T013504Z
-LOCATION:Stadio Ferraris\, Genova
+ 2026 15:00\nTurno: 11\nStadio: Stadio Ferraris\nDove vederla in Italia: DA
+ ZN\nFonte orario: AC Milan
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Stadio Ferraris
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -493,15 +493,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Frosinone
 DTSTART;TZID=Europe/Rome:20261122T180000
 DTEND;TZID=Europe/Rome:20261122T200000
-DTSTAMP:20261130T034759Z
+DTSTAMP:20261206T224507Z
 UID:e0c247e803a33255e6ebefa8@milan-calendar
-SEQUENCE:25
+SEQUENCE:26
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 22/11/2026 
- 18:00\nTurno: 12\nStadio: Stadio San Siro\nLocalità: Milano\nDove vederla
-  in Italia: DAZN\nFonte orario: AC Milan
-LAST-MODIFIED:20261130T034759Z
-LOCATION:Stadio San Siro\, Milano
+ 18:00\nTurno: 12\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN\nF
+ onte orario: AC Milan
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Stadio San Siro
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -537,15 +537,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ Cagliari - AC Milan
 DTSTART;TZID=Europe/Rome:20261130T204500
 DTEND;TZID=Europe/Rome:20261130T224500
-DTSTAMP:20261206T033427Z
+DTSTAMP:20261206T224507Z
 UID:dbfe00a983f6937f6ba0d38d@milan-calendar
-SEQUENCE:24
+SEQUENCE:25
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 30/11/
- 2026 20:45\nTurno: 13\nStadio: Unipol Domus\nLocalità: Cagliari\nDove ved
- erla in Italia: DAZN\nFonte orario: AC Milan
-LAST-MODIFIED:20261206T033427Z
-LOCATION:Unipol Domus\, Cagliari
+ 2026 20:45\nTurno: 13\nStadio: Unipol Domus\nDove vederla in Italia: DAZN\
+ nFonte orario: AC Milan
+LAST-MODIFIED:20261206T224507Z
+LOCATION:Unipol Domus
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
@@ -558,18 +558,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Parma
 DTSTART;TZID=Europe/Rome:20261206T204500
 DTEND;TZID=Europe/Rome:20261206T224500
-DTSTAMP:20261206T204213Z
+DTSTAMP:20261206T224507Z
 UID:cbf473fd1fec79742484d004@milan-calendar
-SEQUENCE:15
+SEQUENCE:16
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 06/12/2026 
  20:45\nTurno: 14\nStadio: Stadio San Siro\nLocalità: Italy\nDove vederla 
  in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria 
  — giornata in corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4. 
- Milan — 31 pt — 14 PG — DR +15\n  5. Como — 29 pt\n  6. Frosinone 
- — 24 pt\nClassifica aggiornata: 06/12/2026 21:42\nFonte classifica: Lega
+ Milan — 33 pt — 14 PG — DR +16\n  5. Como — 29 pt\n  6. Frosinone 
+ — 24 pt\nClassifica aggiornata: 06/12/2026 23:45\nFonte classifica: Lega
   Serie A
-LAST-MODIFIED:20261206T204213Z
+LAST-MODIFIED:20261206T224507Z
 LOCATION:Stadio San Siro\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -604,17 +604,17 @@ BEGIN:VEVENT
 SUMMARY:⚽ Napoli - AC Milan
 DTSTART;TZID=Europe/Rome:20261213T204500
 DTEND;TZID=Europe/Rome:20261213T224500
-DTSTAMP:20261206T204213Z
+DTSTAMP:20261206T224507Z
 UID:002c1aed5d53467e55fbd053@milan-calendar
-SEQUENCE:11
+SEQUENCE:12
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 13/12/
  2026 20:45\nTurno: 15\nStadio: Stadio Maradona\nDove vederla in Italia: DA
  ZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria — giornata in
-  corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4. Milan — 31 pt
-  — 14 PG — DR +15\n  5. Como — 29 pt\n  6. Frosinone — 24 pt\nClas
- sifica aggiornata: 06/12/2026 21:42\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261206T204213Z
+  corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4. Milan — 33 pt
+  — 14 PG — DR +16\n  5. Como — 29 pt\n  6. Frosinone — 24 pt\nClas
+ sifica aggiornata: 06/12/2026 23:45\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261206T224507Z
 LOCATION:Stadio Maradona
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
