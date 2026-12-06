@@ -2809,11 +2809,11 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-12-05T20:40:44Z",
+      "last_modified": "2026-12-06T20:42:13Z",
       "location": "Italy",
       "neutral": false,
       "round": "14",
-      "sequence": 14,
+      "sequence": 15,
       "serie_a_standing": {
         "context": [
           {
@@ -2829,8 +2829,8 @@
             "team": "Inter"
           },
           {
-            "played": 13,
-            "points": 30,
+            "played": 14,
+            "points": 31,
             "position": 4,
             "team": "Milan"
           },
@@ -2847,24 +2847,24 @@
             "team": "Frosinone"
           }
         ],
-        "draws": 3,
+        "draws": 4,
         "goal_difference": 15,
         "losses": 1,
         "pending_recoveries": [],
-        "played": 13,
-        "points": 30,
+        "played": 14,
+        "points": 31,
         "position": 4,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-05T20:40:44Z",
+        "updated_at": "2026-12-06T20:42:13Z",
         "wins": 9
       },
       "source": "AC Milan",
       "source_id": "7zybf5vl8yomk7txslcpj14wk",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
       "start": "2026-12-06T20:45:00+01:00",
-      "status": "Fixture",
+      "status": "Playing",
       "time_source": "AC Milan",
       "time_source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
       "title": "AC Milan - Parma",
@@ -3370,11 +3370,11 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Napoli",
-      "last_modified": "2026-12-06T03:34:27Z",
+      "last_modified": "2026-12-06T20:42:13Z",
       "location": "",
       "neutral": false,
       "round": "15",
-      "sequence": 10,
+      "sequence": 11,
       "serie_a_standing": {
         "context": [
           {
@@ -3390,8 +3390,8 @@
             "team": "Inter"
           },
           {
-            "played": 13,
-            "points": 30,
+            "played": 14,
+            "points": 31,
             "position": 4,
             "team": "Milan"
           },
@@ -3408,17 +3408,17 @@
             "team": "Frosinone"
           }
         ],
-        "draws": 3,
+        "draws": 4,
         "goal_difference": 15,
         "losses": 1,
         "pending_recoveries": [],
-        "played": 13,
-        "points": 30,
+        "played": 14,
+        "points": 31,
         "position": 4,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-05T20:40:44Z",
+        "updated_at": "2026-12-06T20:42:13Z",
         "wins": 9
       },
       "source": "AC Milan",
@@ -4063,7 +4063,7 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2026-12-06T03:34:27Z",
+  "last_changed": "2026-12-06T20:42:13Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
@@ -4080,8 +4080,8 @@
         "team": "Inter"
       },
       {
-        "played": 13,
-        "points": 30,
+        "played": 14,
+        "points": 31,
         "position": 4,
         "team": "Milan"
       },
@@ -4098,17 +4098,17 @@
         "team": "Frosinone"
       }
     ],
-    "draws": 3,
+    "draws": 4,
     "goal_difference": 15,
     "losses": 1,
     "pending_recoveries": [],
-    "played": 13,
-    "points": 30,
+    "played": 14,
+    "points": 31,
     "position": 4,
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-12-05T20:40:44Z",
+    "updated_at": "2026-12-06T20:42:13Z",
     "wins": 9
   },
   "source_errors": [

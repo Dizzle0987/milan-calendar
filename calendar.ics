@@ -558,18 +558,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Parma
 DTSTART;TZID=Europe/Rome:20261206T204500
 DTEND;TZID=Europe/Rome:20261206T224500
-DTSTAMP:20261205T204044Z
+DTSTAMP:20261206T204213Z
 UID:cbf473fd1fec79742484d004@milan-calendar
-SEQUENCE:14
+SEQUENCE:15
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 06/12/2026 
  20:45\nTurno: 14\nStadio: Stadio San Siro\nLocalità: Italy\nDove vederla 
  in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria 
  — giornata in corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4. 
- Milan — 30 pt — 13 PG — DR +15\n  5. Como — 29 pt\n  6. Frosinone 
- — 24 pt\nClassifica aggiornata: 05/12/2026 21:40\nFonte classifica: Lega
+ Milan — 31 pt — 14 PG — DR +15\n  5. Como — 29 pt\n  6. Frosinone 
+ — 24 pt\nClassifica aggiornata: 06/12/2026 21:42\nFonte classifica: Lega
   Serie A
-LAST-MODIFIED:20261205T204044Z
+LAST-MODIFIED:20261206T204213Z
 LOCATION:Stadio San Siro\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -604,17 +604,17 @@ BEGIN:VEVENT
 SUMMARY:⚽ Napoli - AC Milan
 DTSTART;TZID=Europe/Rome:20261213T204500
 DTEND;TZID=Europe/Rome:20261213T224500
-DTSTAMP:20261206T033427Z
+DTSTAMP:20261206T204213Z
 UID:002c1aed5d53467e55fbd053@milan-calendar
-SEQUENCE:10
+SEQUENCE:11
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 13/12/
  2026 20:45\nTurno: 15\nStadio: Stadio Maradona\nDove vederla in Italia: DA
  ZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria — giornata in
-  corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4. Milan — 30 pt
-  — 13 PG — DR +15\n  5. Como — 29 pt\n  6. Frosinone — 24 pt\nClas
- sifica aggiornata: 05/12/2026 21:40\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261206T033427Z
+  corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4. Milan — 31 pt
+  — 14 PG — DR +15\n  5. Como — 29 pt\n  6. Frosinone — 24 pt\nClas
+ sifica aggiornata: 06/12/2026 21:42\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261206T204213Z
 LOCATION:Stadio Maradona
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
