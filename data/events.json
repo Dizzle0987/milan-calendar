@@ -2809,11 +2809,11 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-12-07T03:50:28Z",
+      "last_modified": "2026-12-08T02:17:16Z",
       "location": "Milano",
       "neutral": false,
       "round": "14",
-      "sequence": 17,
+      "sequence": 18,
       "serie_a_standing": {
         "context": [
           {
@@ -2850,14 +2850,13 @@
         "draws": 3,
         "goal_difference": 16,
         "losses": 1,
-        "pending_recoveries": [],
         "played": 14,
         "points": 33,
         "position": 4,
-        "provisional": true,
+        "provisional": false,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-06T22:45:07Z",
+        "updated_at": "2026-12-08T02:17:16Z",
         "wins": 10
       },
       "source": "AC Milan",
@@ -3370,11 +3369,11 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Napoli",
-      "last_modified": "2026-12-06T22:45:07Z",
+      "last_modified": "2026-12-08T02:17:16Z",
       "location": "",
       "neutral": false,
       "round": "15",
-      "sequence": 12,
+      "sequence": 13,
       "serie_a_standing": {
         "context": [
           {
@@ -3411,14 +3410,13 @@
         "draws": 3,
         "goal_difference": 16,
         "losses": 1,
-        "pending_recoveries": [],
         "played": 14,
         "points": 33,
         "position": 4,
-        "provisional": true,
+        "provisional": false,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-06T22:45:07Z",
+        "updated_at": "2026-12-08T02:17:16Z",
         "wins": 10
       },
       "source": "AC Milan",
@@ -4063,7 +4061,7 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2026-12-07T03:50:28Z",
+  "last_changed": "2026-12-08T02:17:16Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
@@ -4101,18 +4099,16 @@
     "draws": 3,
     "goal_difference": 16,
     "losses": 1,
-    "pending_recoveries": [],
     "played": 14,
     "points": 33,
     "position": 4,
-    "provisional": true,
+    "provisional": false,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-12-06T22:45:07Z",
+    "updated_at": "2026-12-08T02:17:16Z",
     "wins": 10
   },
   "source_errors": [
-    "ESPN recuperi Serie A: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20260801-20270630&limit=1000",
     "AC Milan: nessun orario esplicito per il Milan",
     "Gazzetta dello Sport: 404 Client Error: Not Found for url: https://www.gazzetta.it/Calcio/Serie-A/Milan/",
     "DAZN: 403 Client Error: Forbidden for url: https://www.dazn.com/it-IT/schedule",
@@ -4122,6 +4118,7 @@
     "Broadcast CBC Sport (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://cbcsport.az/tv_program_schedule",
     "Broadcast RTL+ (AC Milan - Sunderland FC): 404 Client Error: Not Found for url: https://plus.rtl.de/video-tv/sport",
     "Broadcast MacEkran (AC Milan - Sunderland FC): 521 Server Error: <none> for url: https://macekran.com/mac/ac-milan-vs-sunderland-2026-12-10",
+    "Broadcast Sportkritik (AC Milan - Sunderland FC): HTTPSConnectionPool(host='sportkritik.az', port=443): Max retries exceeded with url: /wp-json/wp/v2/search?search=Sunderland%20FC%20A.C.%20Milan (Caused by NewConnectionError(\"HTTPSConnection(host='sportkritik.az', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
     "Broadcast bTV (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://www.btv.bg/programata/",
     "Broadcast DAZN Portugal (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://www.dazn.com/pt-PT/competitor/Competitor%3A9dntj5dioj5ex52yrgwzxrq9l",
     "Broadcast HBO Max (AC Milan - Sunderland FC): 403 Client Error: Forbidden for url: https://www.hbomax.com/gb/en/sports"
