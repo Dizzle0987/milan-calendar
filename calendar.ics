@@ -583,15 +583,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Sunderland FC
 DTSTART;TZID=Europe/Rome:20261210T210000
 DTEND;TZID=Europe/Rome:20261210T230000
-DTSTAMP:20261208T184530Z
+DTSTAMP:20261209T014913Z
 UID:97982c44b5b8526e3dfb5444@milan-calendar
-SEQUENCE:23
+SEQUENCE:24
 CATEGORIES:UEFA Europa League,AC Milan
 DESCRIPTION:Competizione: UEFA Europa League\nMilan: Casa\nOrario (Roma): 
  10/12/2026 21:00\nTurno: 6\nStadio: San Siro Stadium\nLocalità: Milan\, I
  taly\nDove vederla:\nSky Sport e NOW — Italia — https://www.nowtv.it/s
  port/calcio/milan
-LAST-MODIFIED:20261208T184530Z
+LAST-MODIFIED:20261209T014913Z
 LOCATION:San Siro Stadium\, Milan\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
