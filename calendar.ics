@@ -447,9 +447,9 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Ferencváros
 DTSTART;TZID=Europe/Rome:20261105T184500
 DTEND;TZID=Europe/Rome:20261105T204500
-DTSTAMP:20261105T200415Z
+DTSTAMP:20261209T152222Z
 UID:7104e20380283c03c6625881@milan-calendar
-SEQUENCE:16
+SEQUENCE:17
 CATEGORIES:UEFA Europa League,AC Milan
 DESCRIPTION:Competizione: UEFA Europa League\nMilan: Casa\nOrario (Roma): 
  05/11/2026 18:45\nTurno: 4\nStadio: San Siro Stadium\nLocalità: Milano\nD
@@ -457,8 +457,9 @@ DESCRIPTION:Competizione: UEFA Europa League\nMilan: Casa\nOrario (Roma):
  lcio/milan\nPossibili alternative estere — da confermare:\nCBC Sport —
   Azerbaijan — VPN — https://cbcsport.az/live/ — TV confermata · Str
  eaming web da verificare\nM4 Sport — Ungheria — VPN — https://mediak
- likk.hu/elo/mtv4live — TV confermata · Streaming web da verificare
-LAST-MODIFIED:20261105T200415Z
+ likk.hu/elo/mtv4live — TV confermata · Streaming web da verificare\nNes
+ suna alternativa estera gratuita verificata
+LAST-MODIFIED:20261209T152222Z
 LOCATION:San Siro Stadium\, Milano
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -514,16 +515,17 @@ BEGIN:VEVENT
 SUMMARY:⚽ Olympiacos - AC Milan
 DTSTART;TZID=Europe/Rome:20261126T184500
 DTEND;TZID=Europe/Rome:20261126T204500
-DTSTAMP:20261126T214227Z
+DTSTAMP:20261209T152222Z
 UID:716d30d10cd2a53f2b53c687@milan-calendar
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:UEFA Europa League,AC Milan
 DESCRIPTION:Competizione: UEFA Europa League\nMilan: Trasferta\nOrario (Ro
  ma): 26/11/2026 18:45\nTurno: 5\nStadio: Stadio Georgios Karaiskákis\nLoc
  alità: Piraeus\nDove vederla:\nSky Sport e NOW — Italia — https://www
  .nowtv.it/sport/calcio/milan\nANT1 — Grecia — VPN — https://www.ante
- nna.gr/live — TV confermata · Streaming web da verificare
-LAST-MODIFIED:20261126T214227Z
+ nna.gr/live — TV confermata · Streaming web da verificare\nNessuna alte
+ rnativa estera gratuita verificata
+LAST-MODIFIED:20261209T152222Z
 LOCATION:Stadio Georgios Karaiskákis\, Piraeus
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -583,15 +585,15 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Sunderland FC
 DTSTART;TZID=Europe/Rome:20261210T210000
 DTEND;TZID=Europe/Rome:20261210T230000
-DTSTAMP:20261209T014913Z
+DTSTAMP:20261209T152222Z
 UID:97982c44b5b8526e3dfb5444@milan-calendar
-SEQUENCE:24
+SEQUENCE:25
 CATEGORIES:UEFA Europa League,AC Milan
 DESCRIPTION:Competizione: UEFA Europa League\nMilan: Casa\nOrario (Roma): 
  10/12/2026 21:00\nTurno: 6\nStadio: San Siro Stadium\nLocalità: Milan\, I
  taly\nDove vederla:\nSky Sport e NOW — Italia — https://www.nowtv.it/s
- port/calcio/milan
-LAST-MODIFIED:20261209T014913Z
+ port/calcio/milan\nNessuna alternativa estera gratuita verificata
+LAST-MODIFIED:20261209T152222Z
 LOCATION:San Siro Stadium\, Milan\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all

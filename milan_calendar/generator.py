@@ -4270,6 +4270,15 @@ def _broadcast_description_lines(data: dict[str, Any]) -> list[str]:
                     option["broadcaster"], option["country"], vpn, url, availability) if v))
             if possible_lines:
                 lines.extend(["Possibili alternative estere — da confermare:", *possible_lines[:3]])
+            if not any(
+                option.get("country_code") not in {None, "", "IT", "ZZ"}
+                and option.get("match_confirmed") is True
+                and option.get("web_stream_free") is True
+                and option.get("access", option.get("free_or_pay")) not in {"paid", "included"}
+                for option in foreign + (data.get("broadcast_candidates") or [])
+                + (data.get("foreign_possible_broadcasts") or [])
+            ):
+                lines.append("Nessuna alternativa estera gratuita verificata")
         return lines
     options = data.get("broadcast_options") or []
     italian = [option for option in options if option.get("country_code") == "IT"]

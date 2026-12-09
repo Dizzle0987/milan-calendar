@@ -2250,7 +2250,7 @@
       "free_italian_broadcasts": [],
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-11-05T20:04:15Z",
+      "last_modified": "2026-12-09T15:22:22Z",
       "location": "Milano",
       "neutral": false,
       "opponent_country": "Ungheria",
@@ -2258,7 +2258,7 @@
       "opponent_country_source": "broadcast source registry",
       "primary_italian_broadcast": null,
       "round": "4",
-      "sequence": 16,
+      "sequence": 17,
       "source": "AC Milan",
       "source_id": "e64ut8qw4eckzlr4vbm0ln3f8",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
@@ -2725,7 +2725,7 @@
       "free_italian_broadcasts": [],
       "home_away": "Trasferta",
       "home_team": "Olympiacos",
-      "last_modified": "2026-11-26T21:42:27Z",
+      "last_modified": "2026-12-09T15:22:22Z",
       "location": "Piraeus",
       "neutral": false,
       "opponent_country": "Grecia",
@@ -2765,7 +2765,7 @@
         "web_stream_free": "unknown"
       },
       "round": "5",
-      "sequence": 13,
+      "sequence": 14,
       "source": "AC Milan",
       "source_id": "e9m2maghftf0rxhxrddw3sjro",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
@@ -3309,7 +3309,7 @@
       "free_italian_broadcasts": [],
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-12-09T01:49:13Z",
+      "last_modified": "2026-12-09T15:22:22Z",
       "location": "Milan, Italy",
       "neutral": false,
       "opponent_country": "Regno Unito",
@@ -3349,7 +3349,7 @@
         "web_stream_free": "unknown"
       },
       "round": "6",
-      "sequence": 24,
+      "sequence": 25,
       "source": "AC Milan",
       "source_id": "ehuhpaea5au1xwmjpgxouwys4",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
@@ -4061,7 +4061,7 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2026-12-09T01:49:13Z",
+  "last_changed": "2026-12-09T15:22:22Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [

@@ -122,6 +122,10 @@ def test_runtime_m4_tv_confirmation_stays_unknown_web_and_appears_as_possible(mo
     assert 'Possibili alternative estere — da confermare:' in text
     assert 'M4 Sport — Ungheria — VPN — https://mediaklikk.hu/elo/mtv4live' in text
     assert 'TV confermata · Streaming web da verificare' in text
+    assert 'Nessuna alternativa estera gratuita verificata' in text
+    candidate['web_stream_free'] = True
+    assert 'Nessuna alternativa estera gratuita verificata' not in '\n'.join(g._broadcast_description_lines(result[0]))
+    candidate['web_stream_free'] = 'unknown'
     assert text.index('Sky Sport') < text.index('M4 Sport')
     # A verified schedule is sufficient for visibility without an official player.
     candidate['watch_url'] = None

@@ -331,8 +331,13 @@
         else rows.push({ label: `🇮🇹 ${broadcastText(event)}` });
         if (foreign.length) rows.push(...foreign.map(option => ({ label: `🌍 ${option.broadcaster} — ${option.country} ✓`, option })));
         if (possible.length) rows.push(...possible.map(option => ({ label: `🌍 ${option.broadcaster} — ${option.country}${option.watch_url && option.vpn_required !== false ? " — VPN" : ""} · TV confermata · ${option.web_stream_free === true ? "Streaming web gratuito" : option.web_stream_free === false ? "Streaming web non gratuito" : "Streaming web da verificare"}`, option, possible: true })));
-        else if (!foreign.length && !manual.length) rows.push({ label: "🌍 In chiaro all'estero — Da confermare" });
+        else if (!event.broadcast_show_possible && !foreign.length && !manual.length) rows.push({ label: "🌍 In chiaro all'estero — Da confermare" });
         rows.push(...manual.map(option => ({ label: `🌍 TV confermata: ${option.broadcaster} — ${option.country}${option.show_tv_status && option.web_stream_free === "unknown" ? " · Streaming web da verificare" : ""}`, option, possible: !!option.show_tv_status })));
+        if (event.broadcast_show_possible && ![...foreign, ...manual, ...(event.broadcast_candidates || []), ...(event.foreign_possible_broadcasts || [])].some(option =>
+          option.country_code && !["IT", "ZZ"].includes(option.country_code)
+          && option.match_confirmed === true && option.web_stream_free === true
+          && !["paid", "included"].includes(option.access ?? option.free_or_pay)
+        )) rows.push({ label: "Nessuna alternativa estera gratuita verificata" });
 
         element.append(document.createTextNode("Dove vederla: "));
         rows.forEach((row, index) => {

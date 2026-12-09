@@ -33,6 +33,12 @@ assert.ok(rendered.indexOf("Sky Sport e NOW") < rendered.indexOf("M4 Sport"));
 for (const forbidden of ["Paid", "Unconfirmed", "Unknown country", "YouTube", "Streaming web gratuito", "UNKNOWN", "POSSIBLE_FREE"]) assert.ok(!rendered.includes(forbidden));
 assert.deepEqual(links(result), [m4.watch_url]);
 assert.equal(JSON.stringify(event), before);
+const noFreeLabel = "Nessuna alternativa estera gratuita verificata";
+const checked = {...event, broadcast_show_possible: true};
+assert.ok(text(broadcastElement(checked)).includes(noFreeLabel));
+assert.ok(text(broadcastElement({...checked, broadcast_candidates: []})).includes(noFreeLabel));
+assert.ok(!text(broadcastElement({...checked, broadcast_candidates: [{...m4, web_stream_free: true}]})).includes(noFreeLabel));
+assert.ok(!rendered.includes(noFreeLabel));
 const scheduleOnly = broadcastElement({...event, broadcast_candidates: [
   {...m4, watch_url: null, source_schedule: "https://m4sport.hu/musor"}
 ]});
