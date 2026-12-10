@@ -3864,7 +3864,9 @@ def apply_manual_international_tv_options(
                            for key in ("home_team", "away_team"))
                     or option.get("country_code") in {None, "", "IT", "ZZ"}
                     or not _verified_official_url(option, "watch_url")
-                    or not _verified_official_url(option, "source_schedule")):
+                    or not _verified_official_url(
+                        {**option, "official_domains": option.get("schedule_domains")
+                         or option.get("official_domains")}, "source_schedule")):
                 continue
             user_confirmed = option.get("status") == "CONFIRMED_FREE" and any(
                 row.get("source_type") == "user_confirmation"
@@ -4239,7 +4241,8 @@ def _broadcast_description_lines(data: dict[str, Any]) -> list[str]:
             seen.add(key)
             vpn = "VPN" if option.get("vpn_required", True) else ""
             availability = (
-                "TV confermata · Streaming web da verificare"
+                option.get("compact_availability_label")
+                or "TV confermata · Streaming web da verificare"
                 if option.get("show_tv_status") and option.get("web_stream_free") == "unknown"
                 else ""
             )

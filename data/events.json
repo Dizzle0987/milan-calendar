@@ -3306,10 +3306,71 @@
           "web_stream_free": "unknown"
         }
       ],
+      "foreign_tv_broadcasts": [
+        {
+          "access": "unknown",
+          "away_team": "Sunderland FC",
+          "broadcast_free": "unknown",
+          "broadcast_start_rome": "20:55",
+          "broadcaster": "TDM Desporto (93)",
+          "compact_availability_label": "TV in palinsesto · Gratuità dello streaming da verificare",
+          "compact_notes": true,
+          "competition": "UEFA Europa League",
+          "country": "Macao",
+          "country_code": "MO",
+          "date": "2026-12-10",
+          "fixture_start": "2026-12-10T21:00:00+01:00",
+          "home_team": "AC Milan",
+          "match_confirmed": true,
+          "official_domains": [
+            "tdm.com.mo"
+          ],
+          "schedule_domains": [
+            "epg.wwwsta.com"
+          ],
+          "show_tv_status": true,
+          "source_schedule": "https://epg.wwwsta.com/channel/677/?date=2026-12-11",
+          "status": "UNKNOWN",
+          "vpn_required": null,
+          "watch_url": "https://www.tdm.com.mo/zh-hant/live",
+          "web_match_confirmed": false,
+          "web_stream_free": "unknown"
+        },
+        {
+          "access": "unknown",
+          "away_team": "Sunderland FC",
+          "broadcast_free": "unknown",
+          "broadcast_start_rome": "20:55",
+          "broadcaster": "ZO’R TV",
+          "compact_availability_label": "TV in palinsesto · Gratuità dello streaming da verificare",
+          "compact_notes": true,
+          "competition": "UEFA Europa League",
+          "country": "Uzbekistan",
+          "country_code": "UZ",
+          "date": "2026-12-10",
+          "fixture_start": "2026-12-10T21:00:00+01:00",
+          "home_team": "AC Milan",
+          "match_confirmed": true,
+          "official_domains": [
+            "salomtv.uz"
+          ],
+          "schedule_domains": [
+            "livesoccertv.com"
+          ],
+          "show_tv_status": true,
+          "source_guide": "https://goliston.com/",
+          "source_schedule": "https://www.livesoccertv.com/match/sunderland-vs-milan/1jim9",
+          "status": "UNKNOWN",
+          "vpn_required": null,
+          "watch_url": "https://salomtv.uz/uz/channels/75c30fd0-ec2e-43c3-87a1-c168faa78f41",
+          "web_match_confirmed": false,
+          "web_stream_free": "unknown"
+        }
+      ],
       "free_italian_broadcasts": [],
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-12-09T15:22:22Z",
+      "last_modified": "2026-12-10T07:27:06Z",
       "location": "Milan, Italy",
       "neutral": false,
       "opponent_country": "Regno Unito",
@@ -3349,7 +3410,7 @@
         "web_stream_free": "unknown"
       },
       "round": "6",
-      "sequence": 25,
+      "sequence": 26,
       "source": "AC Milan",
       "source_id": "ehuhpaea5au1xwmjpgxouwys4",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",

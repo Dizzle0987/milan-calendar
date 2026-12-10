@@ -101,7 +101,7 @@ def test_existing_calendar_only_gets_the_target_annotation():
         event.pop("foreign_tv_broadcasts", None)
     result = apply_manual_international_tv_options(events, configuration())
     changed = [(old, new) for old, new in zip(events, result) if old != new]
-    assert len(changed) == 2
+    assert len(changed) == 3
     old, new = next(pair for pair in changed if "Bournemouth" in pair[0]["home_team"])
     assert "Bournemouth" in old["home_team"]
     assert old["start"].startswith("2026-10-22")
@@ -187,6 +187,31 @@ def test_manual_note_cannot_promote_a_confirmed_free_stream():
     result, = apply_manual_international_tv_options([fixture()], payload)
     assert result["foreign_tv_broadcasts"][0]["status"] == "UNKNOWN"
     assert result["foreign_tv_broadcasts"][0]["web_stream_free"] == "unknown"
+
+
+def test_sunderland_guide_options_remain_unverified_on_web():
+    event = {**fixture(), "home_team": "AC Milan", "away_team": "Sunderland FC",
+             "start": "2026-12-10T21:00:00+01:00", "broadcast_show_possible": True}
+    another = {**event, "start": "2026-12-11T21:00:00+01:00"}
+    result, untouched = apply_manual_international_tv_options([event, another], configuration())
+    assert untouched == another
+    options = result["foreign_tv_broadcasts"]
+    assert [(o["broadcaster"], o["country_code"]) for o in options] == [
+        ("TDM Desporto (93)", "MO"), ("ZO’R TV", "UZ")]
+    assert all(o["status"] == "UNKNOWN" and o["web_stream_free"] == "unknown"
+               and o["web_match_confirmed"] is False for o in options)
+    component, = Calendar.from_ical(build_ical([result])).walk("VEVENT")
+    description = str(component["description"])
+    assert description.index("Sky Sport e NOW") < description.index("TDM Desporto (93)")
+    assert description.count("Gratuità dello streaming da verificare") == 2
+    assert "Nessuna alternativa estera gratuita verificata" in description
+    assert "https://www.tdm.com.mo/zh-hant/live" in description
+    assert "https://salomtv.uz/" in description
+    payload = configuration()
+    tdm = next(o for o in payload["international_tv_options"] if o["country_code"] == "MO")
+    tdm["watch_url"] = tdm["source_schedule"]
+    rejected, = apply_manual_international_tv_options([event], payload)
+    assert [o["country_code"] for o in rejected["foreign_tv_broadcasts"]] == ["UZ"]
 
 
 @pytest.mark.parametrize("field,value", [
