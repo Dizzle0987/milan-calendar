@@ -611,18 +611,19 @@ BEGIN:VEVENT
 SUMMARY:⚽ Napoli - AC Milan
 DTSTART;TZID=Europe/Rome:20261213T204500
 DTEND;TZID=Europe/Rome:20261213T224500
-DTSTAMP:20261208T021716Z
+DTSTAMP:20261211T080150Z
 UID:002c1aed5d53467e55fbd053@milan-calendar
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 13/12/
- 2026 20:45\nTurno: 15\nStadio: Stadio Maradona\nDove vederla in Italia: DA
- ZN\nFonte orario: AC Milan\nClassifica Serie A aggiornata — giornata com
- pletata:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4. Milan — 33 p
- t — 14 PG — DR +16\n  5. Como — 29 pt\n  6. Frosinone — 24 pt\nCla
- ssifica aggiornata: 08/12/2026 03:17\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261208T021716Z
-LOCATION:Stadio Maradona
+ 2026 20:45\nTurno: 15\nStadio: Stadio Maradona\nLocalità: Italy\nDove ved
+ erla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A aggiornat
+ a — giornata completata:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶
+  4. Milan — 33 pt — 14 PG — DR +16\n  5. Como — 29 pt\n  6. Frosin
+ one — 24 pt\nClassifica aggiornata: 08/12/2026 03:17\nFonte classifica: 
+ Lega Serie A
+LAST-MODIFIED:20261211T080150Z
+LOCATION:Stadio Maradona\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
