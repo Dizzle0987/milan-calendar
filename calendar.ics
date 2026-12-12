@@ -560,18 +560,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Parma
 DTSTART;TZID=Europe/Rome:20261206T204500
 DTEND;TZID=Europe/Rome:20261206T224500
-DTSTAMP:20261208T021716Z
+DTSTAMP:20261212T081044Z
 UID:cbf473fd1fec79742484d004@milan-calendar
-SEQUENCE:18
+SEQUENCE:19
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 06/12/2026 
  20:45\nTurno: 14\nStadio: Stadio San Siro\nLocalità: Milano\nDove vederla
-  in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A aggiornata 
- — giornata completata:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4
- . Milan — 33 pt — 14 PG — DR +16\n  5. Como — 29 pt\n  6. Frosinon
- e — 24 pt\nClassifica aggiornata: 08/12/2026 03:17\nFonte classifica: Le
- ga Serie A
-LAST-MODIFIED:20261208T021716Z
+  in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria 
+ — giornata in corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 4. 
+ Milan — 33 pt — 14 PG — DR +16\n  5. Como — 29 pt\n  6. Frosinone 
+ — 27 pt\nClassifica aggiornata: 12/12/2026 09:10\nFonte classifica: Lega
+  Serie A
+LAST-MODIFIED:20261212T081044Z
 LOCATION:Stadio San Siro\, Milano
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -611,18 +611,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Napoli - AC Milan
 DTSTART;TZID=Europe/Rome:20261213T204500
 DTEND;TZID=Europe/Rome:20261213T224500
-DTSTAMP:20261211T080150Z
+DTSTAMP:20261212T081044Z
 UID:002c1aed5d53467e55fbd053@milan-calendar
-SEQUENCE:14
+SEQUENCE:15
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 13/12/
  2026 20:45\nTurno: 15\nStadio: Stadio Maradona\nLocalità: Italy\nDove ved
- erla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A aggiornat
- a — giornata completata:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶
-  4. Milan — 33 pt — 14 PG — DR +16\n  5. Como — 29 pt\n  6. Frosin
- one — 24 pt\nClassifica aggiornata: 08/12/2026 03:17\nFonte classifica: 
- Lega Serie A
-LAST-MODIFIED:20261211T080150Z
+ erla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisor
+ ia — giornata in corso:\n  2. Roma — 33 pt\n  3. Inter — 33 pt\n▶ 
+ 4. Milan — 33 pt — 14 PG — DR +16\n  5. Como — 29 pt\n  6. Frosino
+ ne — 27 pt\nClassifica aggiornata: 12/12/2026 09:10\nFonte classifica: L
+ ega Serie A
+LAST-MODIFIED:20261212T081044Z
 LOCATION:Stadio Maradona\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
