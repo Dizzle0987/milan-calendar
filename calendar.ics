@@ -632,18 +632,19 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Como
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
-DTSTAMP:20261213T215505Z
+DTSTAMP:20261214T014350Z
 UID:abbc5591ee1fa9281de25865@milan-calendar
-SEQUENCE:11
+SEQUENCE:12
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 19/12/2026 
- 18:00\nTurno: 16\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN\nF
- onte orario: AC Milan\nClassifica Serie A provvisoria — giornata in cors
- o:\n  1. Lazio — 39 pt\n  2. Inter — 34 pt\n▶ 3. Milan — 34 pt —
-  15 PG — DR +16\n  4. Roma — 33 pt\n  5. Como — 32 pt\nClassifica ag
- giornata: 13/12/2026 22:55\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261213T215505Z
-LOCATION:Stadio San Siro
+ 18:00\nTurno: 16\nStadio: Stadio San Siro\nLocalità: Italy\nDove vederla 
+ in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria 
+ — giornata in corso:\n  1. Lazio — 39 pt\n  2. Inter — 34 pt\n▶ 3.
+  Milan — 34 pt — 15 PG — DR +16\n  4. Roma — 33 pt\n  5. Como — 
+ 32 pt\nClassifica aggiornata: 13/12/2026 22:55\nFonte classifica: Lega Ser
+ ie A
+LAST-MODIFIED:20261214T014350Z
+LOCATION:Stadio San Siro\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM
