@@ -740,15 +740,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Torino
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-DTSTAMP:20260917T045927Z
+DTSTART;TZID=Europe/Rome:20270117T180000
+DTEND;TZID=Europe/Rome:20270117T200000
+DTSTAMP:20261216T074101Z
 UID:53ab99ccd879619beefb1915@milan-calendar
-SEQUENCE:8
+SEQUENCE:9
 CATEGORIES:Serie A,AC Milan
-DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario: da confermare\nTur
- no: 20\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN
-LAST-MODIFIED:20260917T045927Z
+DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 17/01/2027 
+ 18:00\nTurno: 20\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN\nF
+ onte orario: AC Milan
+LAST-MODIFIED:20261216T074101Z
 LOCATION:Stadio San Siro
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -782,15 +783,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Frosinone - AC Milan
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-DTSTAMP:20260917T045927Z
+DTSTART;TZID=Europe/Rome:20270124T180000
+DTEND;TZID=Europe/Rome:20270124T200000
+DTSTAMP:20261216T074101Z
 UID:799e525a74ac3b9c8ff6a400@milan-calendar
-SEQUENCE:8
+SEQUENCE:9
 CATEGORIES:Serie A,AC Milan
-DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario: da confermare
- \nTurno: 21\nStadio: Stadio Stirpe\nDove vederla in Italia: DAZN
-LAST-MODIFIED:20260917T045927Z
+DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 24/01/
+ 2027 18:00\nTurno: 21\nStadio: Stadio Stirpe\nDove vederla in Italia: DAZN
+ \nFonte orario: AC Milan
+LAST-MODIFIED:20261216T074101Z
 LOCATION:Stadio Stirpe
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
