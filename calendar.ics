@@ -607,18 +607,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Napoli - AC Milan
 DTSTART;TZID=Europe/Rome:20261213T204500
 DTEND;TZID=Europe/Rome:20261213T224500
-DTSTAMP:20261215T123642Z
+DTSTAMP:20261218T202848Z
 UID:002c1aed5d53467e55fbd053@milan-calendar
-SEQUENCE:18
+SEQUENCE:19
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 13/12/
  2026 20:45\nTurno: 15\nStadio: Stadio Maradona\nLocalità: Napoli\nDove ve
- derla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A aggiorna
- ta — giornata completata:\n  1. Lazio — 39 pt\n  2. Inter — 34 pt\n
+ derla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provviso
+ ria — giornata in corso:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n
  ▶ 3. Milan — 34 pt — 15 PG — DR +16\n  4. Roma — 33 pt\n  5. Com
- o — 32 pt\nClassifica aggiornata: 15/12/2026 13:36\nFonte classifica: Le
+ o — 32 pt\nClassifica aggiornata: 18/12/2026 21:28\nFonte classifica: Le
  ga Serie A
-LAST-MODIFIED:20261215T123642Z
+LAST-MODIFIED:20261218T202848Z
 LOCATION:Stadio Maradona\, Napoli
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -632,18 +632,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Como
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
-DTSTAMP:20261215T123642Z
+DTSTAMP:20261218T202848Z
 UID:abbc5591ee1fa9281de25865@milan-calendar
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 19/12/2026 
  18:00\nTurno: 16\nStadio: Stadio San Siro\nLocalità: Italy\nDove vederla 
- in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A aggiornata —
-  giornata completata:\n  1. Lazio — 39 pt\n  2. Inter — 34 pt\n▶ 3. 
- Milan — 34 pt — 15 PG — DR +16\n  4. Roma — 33 pt\n  5. Como — 3
- 2 pt\nClassifica aggiornata: 15/12/2026 13:36\nFonte classifica: Lega Seri
- e A
-LAST-MODIFIED:20261215T123642Z
+ in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria 
+ — giornata in corso:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n▶ 3.
+  Milan — 34 pt — 15 PG — DR +16\n  4. Roma — 33 pt\n  5. Como — 
+ 32 pt\nClassifica aggiornata: 18/12/2026 21:28\nFonte classifica: Lega Ser
+ ie A
+LAST-MODIFIED:20261218T202848Z
 LOCATION:Stadio San Siro\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
