@@ -160,24 +160,24 @@ TRIGGER:-PT2H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎲 Sorteggio fase campionato Europa League 2026/27
+SUMMARY:🎲 Sorteggio fase campionato UEFA Europa League 2026/27
 DTSTART;TZID=Europe/Rome:20260828T130000
 DTEND;TZID=Europe/Rome:20260828T140000
-DTSTAMP:20261219T191525Z
+DTSTAMP:20261219T194712Z
 UID:49afa1729a4f555ae6bcc0ab@milan-calendar
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:UEFA Europa League,AC Milan
 DESCRIPTION:Competizione: UEFA Europa League\nTipo: Sorteggio\nOrario (Rom
- a): 28/08/2026 13:00\nStadio: Grimaldi Forum\nLocalità: Monaco\nIl Milan 
- partecipa alla fase campionato. Orario ufficiale UEFA: 13:00 CET\, coincid
- ente con Europe/Rome in questa data.
-LAST-MODIFIED:20261219T191525Z
-LOCATION:Grimaldi Forum\, Monaco
+ a): 28/08/2026 13:00\nStadio: Monaco\nLocalità: Monaco\nData e orario rec
+ uperati automaticamente dalla pagina ufficiale UEFA.
+LAST-MODIFIED:20261219T194712Z
+LOCATION:Monaco
 TRANSP:OPAQUE
 URL:https://www.uefa.com/uefaeuropaleague/draws/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tra 30 minuti: Sorteggio fase campionato Europa League 2026/27
+DESCRIPTION:Tra 30 minuti: Sorteggio fase campionato UEFA Europa League 20
+ 26/27
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -628,18 +628,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Como
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
-DTSTAMP:20261219T191525Z
+DTSTAMP:20261219T194712Z
 UID:abbc5591ee1fa9281de25865@milan-calendar
-SEQUENCE:15
+SEQUENCE:16
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 19/12/2026 
  18:00\nTurno: 16\nStadio: Stadio San Siro\nLocalità: Milano\nDove vederla
   in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria 
  — giornata in corso:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n▶ 3.
-  Milan — 35 pt — 16 PG — DR +16\n  4. Roma — 33 pt\n  5. Como — 
- 33 pt\nClassifica aggiornata: 19/12/2026 20:15\nFonte classifica: Lega Ser
+  Milan — 35 pt — 16 PG — DR +16\n  4. Roma — 34 pt\n  5. Como — 
+ 33 pt\nClassifica aggiornata: 19/12/2026 20:47\nFonte classifica: Lega Ser
  ie A
-LAST-MODIFIED:20261219T191525Z
+LAST-MODIFIED:20261219T194712Z
 LOCATION:Stadio San Siro\, Milano
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -653,17 +653,17 @@ BEGIN:VEVENT
 SUMMARY:⚽ Monza - AC Milan
 DTSTART;TZID=Europe/Rome:20270102T204500
 DTEND;TZID=Europe/Rome:20270102T224500
-DTSTAMP:20261219T191525Z
+DTSTAMP:20261219T194712Z
 UID:7fbe5f237ff0027359e82bec@milan-calendar
-SEQUENCE:11
+SEQUENCE:12
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 02/01/
  2027 20:45\nTurno: 17\nStadio: U-Power Stadium\nDove vederla in Italia: DA
  ZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria — giornata in
   corso:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n▶ 3. Milan — 35 p
- t — 16 PG — DR +16\n  4. Roma — 33 pt\n  5. Como — 33 pt\nClassifi
- ca aggiornata: 19/12/2026 20:15\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261219T191525Z
+ t — 16 PG — DR +16\n  4. Roma — 34 pt\n  5. Como — 33 pt\nClassifi
+ ca aggiornata: 19/12/2026 20:47\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261219T194712Z
 LOCATION:U-Power Stadium
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
