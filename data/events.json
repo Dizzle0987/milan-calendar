@@ -177,22 +177,23 @@
       "event_kind": "draw",
       "home_away": "",
       "id": "europa-league-league-phase-draw-2026-27",
-      "last_modified": "2026-12-19T05:26:28Z",
+      "last_modified": "2026-12-19T19:15:25Z",
       "location": "Monaco",
       "neutral": false,
-      "notes": "Data e orario recuperati automaticamente dalla pagina ufficiale UEFA.",
+      "notes": "Il Milan partecipa alla fase campionato. Orario ufficiale UEFA: 13:00 CET, coincidente con Europe/Rome in questa data.",
       "reminder_minutes": 30,
-      "sequence": 5,
+      "round": "",
+      "sequence": 6,
       "source": "UEFA",
-      "source_id": "84c56161-9ec7-4263-a9cb-2f9f4fd2971a",
+      "source_id": "europa-league-league-phase-draw-2026-27",
       "source_url": "https://www.uefa.com/uefaeuropaleague/draws/",
       "start": "2026-08-28T13:00:00+02:00",
       "status": "scheduled",
       "time_source": "",
       "time_source_url": "",
-      "title": "Sorteggio fase campionato UEFA Europa League 2026/27",
+      "title": "Sorteggio fase campionato Europa League 2026/27",
       "uid": "49afa1729a4f555ae6bcc0ab@milan-calendar",
-      "venue": "Monaco"
+      "venue": "Grimaldi Forum"
     },
     {
       "all_day": false,
@@ -3409,11 +3410,11 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2026-12-18T20:28:48Z",
-      "location": "Italy",
+      "last_modified": "2026-12-19T19:15:25Z",
+      "location": "Milano",
       "neutral": false,
       "round": "16",
-      "sequence": 14,
+      "sequence": 15,
       "serie_a_standing": {
         "context": [
           {
@@ -3429,8 +3430,8 @@
             "team": "Inter"
           },
           {
-            "played": 15,
-            "points": 34,
+            "played": 16,
+            "points": 35,
             "position": 3,
             "team": "Milan"
           },
@@ -3441,30 +3442,30 @@
             "team": "Roma"
           },
           {
-            "played": 15,
-            "points": 32,
+            "played": 16,
+            "points": 33,
             "position": 5,
             "team": "Como"
           }
         ],
-        "draws": 4,
+        "draws": 5,
         "goal_difference": 16,
         "losses": 1,
         "pending_recoveries": [],
-        "played": 15,
-        "points": 34,
+        "played": 16,
+        "points": 35,
         "position": 3,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-18T20:28:48Z",
+        "updated_at": "2026-12-19T19:15:25Z",
         "wins": 10
       },
       "source": "AC Milan",
       "source_id": "85sx8dq3k4h8e3dhyhuo2qplg",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
       "start": "2026-12-19T18:00:00+01:00",
-      "status": "Fixture",
+      "status": "Played",
       "time_source": "AC Milan",
       "time_source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
       "title": "AC Milan - Como",
@@ -3479,11 +3480,11 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Monza",
-      "last_modified": "2026-12-18T23:52:52Z",
+      "last_modified": "2026-12-19T19:15:25Z",
       "location": "",
       "neutral": false,
       "round": "17",
-      "sequence": 10,
+      "sequence": 11,
       "serie_a_standing": {
         "context": [
           {
@@ -3499,8 +3500,8 @@
             "team": "Inter"
           },
           {
-            "played": 15,
-            "points": 34,
+            "played": 16,
+            "points": 35,
             "position": 3,
             "team": "Milan"
           },
@@ -3511,23 +3512,23 @@
             "team": "Roma"
           },
           {
-            "played": 15,
-            "points": 32,
+            "played": 16,
+            "points": 33,
             "position": 5,
             "team": "Como"
           }
         ],
-        "draws": 4,
+        "draws": 5,
         "goal_difference": 16,
         "losses": 1,
         "pending_recoveries": [],
-        "played": 15,
-        "points": 34,
+        "played": 16,
+        "points": 35,
         "position": 3,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-18T20:28:48Z",
+        "updated_at": "2026-12-19T19:15:25Z",
         "wins": 10
       },
       "source": "AC Milan",
@@ -4124,7 +4125,7 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2026-12-19T05:26:28Z",
+  "last_changed": "2026-12-19T19:15:25Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
@@ -4141,8 +4142,8 @@
         "team": "Inter"
       },
       {
-        "played": 15,
-        "points": 34,
+        "played": 16,
+        "points": 35,
         "position": 3,
         "team": "Milan"
       },
@@ -4153,33 +4154,36 @@
         "team": "Roma"
       },
       {
-        "played": 15,
-        "points": 32,
+        "played": 16,
+        "points": 33,
         "position": 5,
         "team": "Como"
       }
     ],
-    "draws": 4,
+    "draws": 5,
     "goal_difference": 16,
     "losses": 1,
     "pending_recoveries": [],
-    "played": 15,
-    "points": 34,
+    "played": 16,
+    "points": 35,
     "position": 3,
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-12-18T20:28:48Z",
+    "updated_at": "2026-12-19T19:15:25Z",
     "wins": 10
   },
   "source_errors": [
     "ESPN recuperi Serie A: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20260801-20270630&limit=1000",
     "AC Milan: nessun orario esplicito per il Milan",
     "Gazzetta dello Sport: 404 Client Error: Not Found for url: https://www.gazzetta.it/Calcio/Serie-A/Milan/",
-    "DAZN: 403 Client Error: Forbidden for url: https://www.dazn.com/it-IT/schedule",
+    "DAZN: nessun orario esplicito per il Milan",
     "Sky Sport: nessun orario esplicito per il Milan",
     "Mediaset: 404 Client Error: Not Found for url: https://mediasetinfinity.mediaset.it/sport",
-    "Prime Video: nessun orario esplicito per il Milan"
+    "Prime Video: nessun orario esplicito per il Milan",
+    "UEFA sorteggi UEFA Champions League: 403 Client Error: Forbidden for url: https://www.uefa.com/uefachampionsleague/draws/",
+    "UEFA sorteggi UEFA Europa League: 403 Client Error: Forbidden for url: https://www.uefa.com/uefaeuropaleague/draws/",
+    "UEFA sorteggi UEFA Conference League: 403 Client Error: Forbidden for url: https://www.uefa.com/uefaconferenceleague/draws/"
   ],
   "sources_used": [
     "AC Milan",
@@ -4187,8 +4191,7 @@
     "ESPN classifica",
     "Lega Serie A classifica",
     "TheSportsDB",
-    "NOW",
-    "UEFA sorteggi"
+    "NOW"
   ],
   "timezone": "Europe/Rome"
 }
