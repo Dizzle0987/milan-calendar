@@ -653,18 +653,19 @@ BEGIN:VEVENT
 SUMMARY:⚽ Monza - AC Milan
 DTSTART;TZID=Europe/Rome:20270102T204500
 DTEND;TZID=Europe/Rome:20270102T224500
-DTSTAMP:20261219T212825Z
+DTSTAMP:20261220T012641Z
 UID:7fbe5f237ff0027359e82bec@milan-calendar
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 02/01/
- 2027 20:45\nTurno: 17\nStadio: U-Power Stadium\nDove vederla in Italia: DA
- ZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria — giornata in
-  corso:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n▶ 3. Milan — 35 p
- t — 16 PG — DR +16\n  4. Roma — 33 pt\n  5. Como — 33 pt\nClassifi
- ca aggiornata: 19/12/2026 22:28\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261219T212825Z
-LOCATION:U-Power Stadium
+ 2027 20:45\nTurno: 17\nStadio: U-Power Stadium\nLocalità: Italy\nDove ved
+ erla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisor
+ ia — giornata in corso:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n▶
+  3. Milan — 35 pt — 16 PG — DR +16\n  4. Roma — 33 pt\n  5. Como 
+ — 33 pt\nClassifica aggiornata: 19/12/2026 22:28\nFonte classifica: Lega
+  Serie A
+LAST-MODIFIED:20261220T012641Z
+LOCATION:U-Power Stadium\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
 BEGIN:VALARM

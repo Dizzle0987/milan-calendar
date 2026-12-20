@@ -3479,11 +3479,11 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Monza",
-      "last_modified": "2026-12-19T21:28:25Z",
-      "location": "",
+      "last_modified": "2026-12-20T01:26:41Z",
+      "location": "Italy",
       "neutral": false,
       "round": "17",
-      "sequence": 13,
+      "sequence": 14,
       "serie_a_standing": {
         "context": [
           {
@@ -4124,7 +4124,7 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2026-12-19T21:28:25Z",
+  "last_changed": "2026-12-20T01:26:41Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
