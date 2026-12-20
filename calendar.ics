@@ -628,18 +628,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Como
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
-DTSTAMP:20261219T212825Z
+DTSTAMP:20261220T195828Z
 UID:abbc5591ee1fa9281de25865@milan-calendar
-SEQUENCE:17
+SEQUENCE:18
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 19/12/2026 
  18:00\nTurno: 16\nStadio: Stadio San Siro\nLocalità: Milano\nDove vederla
-  in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisoria 
- — giornata in corso:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n▶ 3.
-  Milan — 35 pt — 16 PG — DR +16\n  4. Roma — 33 pt\n  5. Como — 
- 33 pt\nClassifica aggiornata: 19/12/2026 22:28\nFonte classifica: Lega Ser
- ie A
-LAST-MODIFIED:20261219T212825Z
+  in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A aggiornata 
+ — giornata completata:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n▶ 
+ 3. Milan — 35 pt — 16 PG — DR +16\n  4. Roma — 33 pt\n  5. Como 
+ — 33 pt\nClassifica aggiornata: 20/12/2026 20:58\nFonte classifica: Lega
+  Serie A
+LAST-MODIFIED:20261220T195828Z
 LOCATION:Stadio San Siro\, Milano
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -653,18 +653,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Monza - AC Milan
 DTSTART;TZID=Europe/Rome:20270102T204500
 DTEND;TZID=Europe/Rome:20270102T224500
-DTSTAMP:20261220T012641Z
+DTSTAMP:20261220T195828Z
 UID:7fbe5f237ff0027359e82bec@milan-calendar
-SEQUENCE:14
+SEQUENCE:15
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 02/01/
  2027 20:45\nTurno: 17\nStadio: U-Power Stadium\nLocalità: Italy\nDove ved
- erla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisor
- ia — giornata in corso:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n▶
-  3. Milan — 35 pt — 16 PG — DR +16\n  4. Roma — 33 pt\n  5. Como 
- — 33 pt\nClassifica aggiornata: 19/12/2026 22:28\nFonte classifica: Lega
-  Serie A
-LAST-MODIFIED:20261220T012641Z
+ erla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A aggiornat
+ a — giornata completata:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n
+ ▶ 3. Milan — 35 pt — 16 PG — DR +16\n  4. Roma — 33 pt\n  5. Com
+ o — 33 pt\nClassifica aggiornata: 20/12/2026 20:58\nFonte classifica: Le
+ ga Serie A
+LAST-MODIFIED:20261220T195828Z
 LOCATION:U-Power Stadium\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
