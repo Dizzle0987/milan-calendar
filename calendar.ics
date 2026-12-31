@@ -763,15 +763,16 @@ BEGIN:VEVENT
 SUMMARY:⚽ Levski Sofia - AC Milan
 DTSTART;TZID=Europe/Rome:20270121T210000
 DTEND;TZID=Europe/Rome:20270121T230000
-DTSTAMP:20261003T052626Z
+DTSTAMP:20261231T023357Z
 UID:2964675f38e6781980702aaf@milan-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:UEFA Europa League,AC Milan
 DESCRIPTION:Competizione: UEFA Europa League\nMilan: Trasferta\nOrario (Ro
  ma): 21/01/2027 21:00\nTurno: 7\nStadio: Stadion Vasil Levski\nDove vederl
- a:\n🇮🇹 Italia — Da confermare\n🌍 In chiaro all'estero — Nessu
- na emittente gratuita confermata al momento\nFonte orario: AC Milan
-LAST-MODIFIED:20261003T052626Z
+ a:\nSky Sport e NOW — Italia — https://sport.sky.it/calcio/champions-l
+ eague/2025/11/20/champions-league-2027-2031-su-sky\nNessuna alternativa es
+ tera gratuita verificata
+LAST-MODIFIED:20261231T023357Z
 LOCATION:Stadion Vasil Levski
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
