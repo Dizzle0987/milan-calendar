@@ -4589,7 +4589,8 @@
     "Broadcast MacEkran (Levski Sofia - AC Milan): Exceeded 30 redirects.",
     "Broadcast TV8: 500 Server Error: Internal Server Error for url: https://www.tv8.it/api/programmingCarousel?from=2027-01-20T23%3A00%3A00.000Z&to=2027-01-21T22%3A59%3A59.999Z",
     "Broadcast bTV (Levski Sofia - AC Milan): 403 Client Error: Forbidden for url: https://www.btv.bg/programata/",
-    "Broadcast DAZN Portugal (Levski Sofia - AC Milan): 403 Client Error: Forbidden for url: https://www.dazn.com/pt-PT/competitor/Competitor%3A9dntj5dioj5ex52yrgwzxrq9l"
+    "Broadcast DAZN Portugal (Levski Sofia - AC Milan): 403 Client Error: Forbidden for url: https://www.dazn.com/pt-PT/competitor/Competitor%3A9dntj5dioj5ex52yrgwzxrq9l",
+    "Broadcast A1 Bulgaria (Levski Sofia - AC Milan): HTTPSConnectionPool(host='www.a1.bg', port=443): Max retries exceeded with url: /sporten-tv-buletin (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.a1.bg', port=443) at 0x7fc1b8d76f00>, 'Connection to www.a1.bg timed out. (connect timeout=10)'))"
   ],
   "sources_used": [
     "AC Milan",
