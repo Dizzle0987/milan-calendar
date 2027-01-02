@@ -3433,62 +3433,62 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Monza",
-      "last_modified": "2027-01-02T18:33:20Z",
+      "last_modified": "2027-01-02T20:41:48Z",
       "location": "Italy",
       "neutral": false,
       "round": "17",
-      "sequence": 17,
+      "sequence": 18,
       "serie_a_standing": {
         "context": [
           {
+            "played": 17,
+            "points": 42,
+            "position": 1,
+            "team": "Lazio"
+          },
+          {
+            "played": 17,
+            "points": 38,
+            "position": 2,
+            "team": "Milan"
+          },
+          {
             "played": 16,
             "points": 37,
-            "position": 2,
+            "position": 3,
             "team": "Inter"
           },
           {
             "played": 17,
             "points": 36,
-            "position": 3,
-            "team": "Roma"
-          },
-          {
-            "played": 16,
-            "points": 35,
             "position": 4,
-            "team": "Milan"
+            "team": "Roma"
           },
           {
             "played": 16,
             "points": 33,
             "position": 5,
             "team": "Como"
-          },
-          {
-            "played": 16,
-            "points": 27,
-            "position": 6,
-            "team": "Juventus"
           }
         ],
         "draws": 5,
-        "goal_difference": 16,
+        "goal_difference": 17,
         "losses": 1,
         "pending_recoveries": [],
-        "played": 16,
-        "points": 35,
-        "position": 4,
+        "played": 17,
+        "points": 38,
+        "position": 2,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2027-01-02T18:33:20Z",
-        "wins": 10
+        "updated_at": "2027-01-02T20:41:48Z",
+        "wins": 11
       },
       "source": "AC Milan",
       "source_id": "88vkxk6wmq3r6xv3z74skbllg",
       "source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
       "start": "2027-01-02T20:45:00+01:00",
-      "status": "Fixture",
+      "status": "Playing",
       "time_source": "AC Milan",
       "time_source_url": "https://www.acmilan.com/en/season/2026/schedule/all",
       "title": "Monza - AC Milan",
@@ -3503,56 +3503,56 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2027-01-02T18:33:20Z",
+      "last_modified": "2027-01-02T20:41:48Z",
       "location": "",
       "neutral": false,
       "round": "18",
-      "sequence": 12,
+      "sequence": 13,
       "serie_a_standing": {
         "context": [
           {
+            "played": 17,
+            "points": 42,
+            "position": 1,
+            "team": "Lazio"
+          },
+          {
+            "played": 17,
+            "points": 38,
+            "position": 2,
+            "team": "Milan"
+          },
+          {
             "played": 16,
             "points": 37,
-            "position": 2,
+            "position": 3,
             "team": "Inter"
           },
           {
             "played": 17,
             "points": 36,
-            "position": 3,
-            "team": "Roma"
-          },
-          {
-            "played": 16,
-            "points": 35,
             "position": 4,
-            "team": "Milan"
+            "team": "Roma"
           },
           {
             "played": 16,
             "points": 33,
             "position": 5,
             "team": "Como"
-          },
-          {
-            "played": 16,
-            "points": 27,
-            "position": 6,
-            "team": "Juventus"
           }
         ],
         "draws": 5,
-        "goal_difference": 16,
+        "goal_difference": 17,
         "losses": 1,
         "pending_recoveries": [],
-        "played": 16,
-        "points": 35,
-        "position": 4,
+        "played": 17,
+        "points": 38,
+        "position": 2,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2027-01-02T18:33:20Z",
-        "wins": 10
+        "updated_at": "2027-01-02T20:41:48Z",
+        "wins": 11
       },
       "source": "AC Milan",
       "source_id": "8c9krcs9lgtwhau1pvz2dzndg",
@@ -4531,53 +4531,53 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2027-01-02T18:33:20Z",
+  "last_changed": "2027-01-02T20:41:48Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
       {
+        "played": 17,
+        "points": 42,
+        "position": 1,
+        "team": "Lazio"
+      },
+      {
+        "played": 17,
+        "points": 38,
+        "position": 2,
+        "team": "Milan"
+      },
+      {
         "played": 16,
         "points": 37,
-        "position": 2,
+        "position": 3,
         "team": "Inter"
       },
       {
         "played": 17,
         "points": 36,
-        "position": 3,
-        "team": "Roma"
-      },
-      {
-        "played": 16,
-        "points": 35,
         "position": 4,
-        "team": "Milan"
+        "team": "Roma"
       },
       {
         "played": 16,
         "points": 33,
         "position": 5,
         "team": "Como"
-      },
-      {
-        "played": 16,
-        "points": 27,
-        "position": 6,
-        "team": "Juventus"
       }
     ],
     "draws": 5,
-    "goal_difference": 16,
+    "goal_difference": 17,
     "losses": 1,
     "pending_recoveries": [],
-    "played": 16,
-    "points": 35,
-    "position": 4,
+    "played": 17,
+    "points": 38,
+    "position": 2,
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2027-01-02T18:33:20Z",
-    "wins": 10
+    "updated_at": "2027-01-02T20:41:48Z",
+    "wins": 11
   },
   "source_errors": [
     "ESPN recuperi Serie A: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20260801-20270630&limit=1000",
