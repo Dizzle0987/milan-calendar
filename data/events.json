@@ -3433,19 +3433,13 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Monza",
-      "last_modified": "2027-01-02T16:51:15Z",
+      "last_modified": "2027-01-02T18:33:20Z",
       "location": "Italy",
       "neutral": false,
       "round": "17",
-      "sequence": 16,
+      "sequence": 17,
       "serie_a_standing": {
         "context": [
-          {
-            "played": 17,
-            "points": 42,
-            "position": 1,
-            "team": "Lazio"
-          },
           {
             "played": 16,
             "points": 37,
@@ -3453,22 +3447,28 @@
             "team": "Inter"
           },
           {
-            "played": 16,
-            "points": 35,
+            "played": 17,
+            "points": 36,
             "position": 3,
-            "team": "Milan"
+            "team": "Roma"
           },
           {
             "played": 16,
-            "points": 33,
+            "points": 35,
             "position": 4,
-            "team": "Roma"
+            "team": "Milan"
           },
           {
             "played": 16,
             "points": 33,
             "position": 5,
             "team": "Como"
+          },
+          {
+            "played": 16,
+            "points": 27,
+            "position": 6,
+            "team": "Juventus"
           }
         ],
         "draws": 5,
@@ -3477,11 +3477,11 @@
         "pending_recoveries": [],
         "played": 16,
         "points": 35,
-        "position": 3,
+        "position": 4,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2027-01-02T16:51:15Z",
+        "updated_at": "2027-01-02T18:33:20Z",
         "wins": 10
       },
       "source": "AC Milan",
@@ -3503,19 +3503,13 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "AC Milan",
-      "last_modified": "2027-01-02T16:51:15Z",
+      "last_modified": "2027-01-02T18:33:20Z",
       "location": "",
       "neutral": false,
       "round": "18",
-      "sequence": 11,
+      "sequence": 12,
       "serie_a_standing": {
         "context": [
-          {
-            "played": 17,
-            "points": 42,
-            "position": 1,
-            "team": "Lazio"
-          },
           {
             "played": 16,
             "points": 37,
@@ -3523,22 +3517,28 @@
             "team": "Inter"
           },
           {
-            "played": 16,
-            "points": 35,
+            "played": 17,
+            "points": 36,
             "position": 3,
-            "team": "Milan"
+            "team": "Roma"
           },
           {
             "played": 16,
-            "points": 33,
+            "points": 35,
             "position": 4,
-            "team": "Roma"
+            "team": "Milan"
           },
           {
             "played": 16,
             "points": 33,
             "position": 5,
             "team": "Como"
+          },
+          {
+            "played": 16,
+            "points": 27,
+            "position": 6,
+            "team": "Juventus"
           }
         ],
         "draws": 5,
@@ -3547,11 +3547,11 @@
         "pending_recoveries": [],
         "played": 16,
         "points": 35,
-        "position": 3,
+        "position": 4,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2027-01-02T16:51:15Z",
+        "updated_at": "2027-01-02T18:33:20Z",
         "wins": 10
       },
       "source": "AC Milan",
@@ -4531,16 +4531,10 @@
       "venue": "Stadio San Siro"
     }
   ],
-  "last_changed": "2027-01-02T16:51:15Z",
+  "last_changed": "2027-01-02T18:33:20Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
-      {
-        "played": 17,
-        "points": 42,
-        "position": 1,
-        "team": "Lazio"
-      },
       {
         "played": 16,
         "points": 37,
@@ -4548,22 +4542,28 @@
         "team": "Inter"
       },
       {
-        "played": 16,
-        "points": 35,
+        "played": 17,
+        "points": 36,
         "position": 3,
-        "team": "Milan"
+        "team": "Roma"
       },
       {
         "played": 16,
-        "points": 33,
+        "points": 35,
         "position": 4,
-        "team": "Roma"
+        "team": "Milan"
       },
       {
         "played": 16,
         "points": 33,
         "position": 5,
         "team": "Como"
+      },
+      {
+        "played": 16,
+        "points": 27,
+        "position": 6,
+        "team": "Juventus"
       }
     ],
     "draws": 5,
@@ -4572,11 +4572,11 @@
     "pending_recoveries": [],
     "played": 16,
     "points": 35,
-    "position": 3,
+    "position": 4,
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2027-01-02T16:51:15Z",
+    "updated_at": "2027-01-02T18:33:20Z",
     "wins": 10
   },
   "source_errors": [

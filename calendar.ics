@@ -649,18 +649,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Monza - AC Milan
 DTSTART;TZID=Europe/Rome:20270102T204500
 DTEND;TZID=Europe/Rome:20270102T224500
-DTSTAMP:20270102T165115Z
+DTSTAMP:20270102T183320Z
 UID:7fbe5f237ff0027359e82bec@milan-calendar
-SEQUENCE:16
+SEQUENCE:17
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Trasferta\nOrario (Roma): 02/01/
  2027 20:45\nTurno: 17\nStadio: U-Power Stadium\nLocalità: Italy\nDove ved
  erla in Italia: DAZN\nFonte orario: AC Milan\nClassifica Serie A provvisor
- ia — giornata in corso:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n▶
-  3. Milan — 35 pt — 16 PG — DR +16\n  4. Roma — 33 pt\n  5. Como 
- — 33 pt\nClassifica aggiornata: 02/01/2027 17:51\nFonte classifica: Lega
-  Serie A
-LAST-MODIFIED:20270102T165115Z
+ ia — giornata in corso:\n  2. Inter — 37 pt\n  3. Roma — 36 pt\n▶ 
+ 4. Milan — 35 pt — 16 PG — DR +16\n  5. Como — 33 pt\n  6. Juventu
+ s — 27 pt\nClassifica aggiornata: 02/01/2027 19:33\nFonte classifica: Le
+ ga Serie A
+LAST-MODIFIED:20270102T183320Z
 LOCATION:U-Power Stadium\, Italy
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
@@ -674,17 +674,17 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan - Fiorentina
 DTSTART;TZID=Europe/Rome:20270105T204500
 DTEND;TZID=Europe/Rome:20270105T224500
-DTSTAMP:20270102T165115Z
+DTSTAMP:20270102T183320Z
 UID:7605afb902d86c5a1bbd49f7@milan-calendar
-SEQUENCE:11
+SEQUENCE:12
 CATEGORIES:Serie A,AC Milan
 DESCRIPTION:Competizione: Serie A\nMilan: Casa\nOrario (Roma): 05/01/2027 
  20:45\nTurno: 18\nStadio: Stadio San Siro\nDove vederla in Italia: DAZN\nF
  onte orario: AC Milan\nClassifica Serie A provvisoria — giornata in cors
- o:\n  1. Lazio — 42 pt\n  2. Inter — 37 pt\n▶ 3. Milan — 35 pt —
-  16 PG — DR +16\n  4. Roma — 33 pt\n  5. Como — 33 pt\nClassifica ag
- giornata: 02/01/2027 17:51\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20270102T165115Z
+ o:\n  2. Inter — 37 pt\n  3. Roma — 36 pt\n▶ 4. Milan — 35 pt — 
+ 16 PG — DR +16\n  5. Como — 33 pt\n  6. Juventus — 27 pt\nClassifica
+  aggiornata: 02/01/2027 19:33\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20270102T183320Z
 LOCATION:Stadio San Siro
 TRANSP:OPAQUE
 URL:https://www.acmilan.com/en/season/2026/schedule/all
